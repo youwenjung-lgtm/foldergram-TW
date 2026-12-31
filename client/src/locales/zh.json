@@ -1,820 +1,820 @@
 {
   "streamingVideo": {
-    "loading": "正在准备视频…",
-    "unavailable": "无法播放此视频。",
-    "retry": "重试播放",
+    "loading": "正在準備影片…",
+    "unavailable": "無法播放此影片。",
+    "retry": "重試播放",
     "maintenance": {
-      "title": "视频播放",
-      "streaming": "流式播放",
-      "previews": "已保存的预览",
-      "result": "视频维护结果",
-      "checking": "正在检查本地视频…",
-      "checkFailed": "无法检查视频维护状态。",
-      "working": "视频维护正在进行。",
-      "needsAttention": "有一项视频维护任务需要处理。",
-      "skipped": "上次操作跳过了一些视频。",
-      "videosPending": "部分本地视频仍设置为流式播放。",
-      "noVideosPending": "没有需要切换为已保存预览的视频。",
-      "cleanupPending": "有视频或已保存的预览可供检查。",
-      "noCleanupPending": "所有已索引的本地视频均使用流式播放。",
-      "checkRemaining": "检查剩余的预览文件",
-      "closeCheck": "关闭"
+      "title": "影片播放",
+      "streaming": "串流播放",
+      "previews": "已儲存的預覽",
+      "result": "影片維護結果",
+      "checking": "正在檢查本機影片…",
+      "checkFailed": "無法檢查影片維護狀態。",
+      "working": "影片維護正在進行中。",
+      "needsAttention": "有一項影片維護任務需要處理。",
+      "skipped": "上次操作略過了一些影片。",
+      "videosPending": "部分本機影片仍設定為串流播放。",
+      "noVideosPending": "沒有需要切換為已儲存預覽的影片。",
+      "cleanupPending": "有影片或已儲存的預覽可供檢查。",
+      "noCleanupPending": "所有已索引的本機影片均使用串流播放。",
+      "checkRemaining": "檢查剩餘的預覽檔案",
+      "closeCheck": "關閉"
     },
     "reclamation": {
-      "recoveryTitle": "恢复视频预览清理",
-      "action": "切换到流媒体播放并移除视频预览",
-      "description": "移除生成的视频副本以释放空间。",
-      "preserved": "Foldergram 会保留原文件、照片、缩略图、媒体库结构和 Immich 数据。",
-      "playbackNote": "转换期间，部分视频的启动或跳转可能较慢。后续导入仍使用 VIDEO_DELIVERY_MODE 设置。",
-      "confirmTitle": "切换到流媒体播放？",
-      "confirmAction": "移除预览文件",
-      "confirmPending": "正在启动清理…",
-      "videosToSwitch": "要切换的视频",
-      "previewsToRemove": "要移除的预览",
-      "estimatedSavings": "预计释放空间",
-      "source": "本地来源",
-      "allSources": "所有本地来源",
-      "assess": "评估预览文件",
-      "scope": "来源：{names}",
-      "noEligibleVideos": "在这些来源中未找到可处理的视频或预览。",
-      "spaceFreed": "已释放 {bytes}",
-      "completedChanges": "已移除 {files} 个预览 · 已将 {videos} 个视频切换到流媒体播放",
-      "dismissResult": "关闭清理结果",
-      "estimate": "已检查 {checked} 个视频。{videos} 个可切换到流媒体播放，{files} 个预览文件可释放 {bytes}。",
-      "result": "已切换 {videos} 个视频，移除 {files} 个预览文件并释放 {bytes}。",
+      "recoveryTitle": "復原影片預覽清理",
+      "action": "切換到串流播放並移除影片預覽",
+      "description": "移除產生的影片副本以釋放空間。",
+      "preserved": "Foldergram 會保留原始檔案、相片、縮圖、媒體庫結構與 Immich 資料。",
+      "playbackNote": "轉換期間，部分影片的啟動或跳轉可能較慢。後續匯入仍使用 VIDEO_DELIVERY_MODE 設定。",
+      "confirmTitle": "切換到串流播放？",
+      "confirmAction": "移除預覽檔案",
+      "confirmPending": "正在啟動清理…",
+      "videosToSwitch": "要切換的影片",
+      "previewsToRemove": "要移除的預覽",
+      "estimatedSavings": "預計釋放空間",
+      "source": "本機來源",
+      "allSources": "所有本機來源",
+      "assess": "評估預覽檔案",
+      "scope": "來源：{names}",
+      "noEligibleVideos": "在這些來源中找不到可處理的影片或預覽。",
+      "spaceFreed": "已釋放 {bytes}",
+      "completedChanges": "已移除 {files} 個預覽 · 已將 {videos} 部影片切換到串流播放",
+      "dismissResult": "關閉清理結果",
+      "estimate": "已檢查 {checked} 部影片。{videos} 部可切換到串流播放，{files} 個預覽檔案可釋放 {bytes}。",
+      "result": "已切換 {videos} 部影片，移除 {files} 個預覽檔案並釋放 {bytes}。",
       "cancel": "取消操作",
-      "resume": "继续或重试",
+      "resume": "繼續或重試",
       "status": {
-        "assessing": "正在评估预览文件…",
-        "ready": "评估已完成",
-        "running": "正在切换视频并移除预览文件…",
+        "assessing": "正在評估預覽檔案…",
+        "ready": "評估已完成",
+        "running": "正在切換影片並移除預覽檔案…",
         "complete": "操作已完成",
         "cancelled": "操作已取消",
-        "interrupted": "操作已中断"
+        "interrupted": "操作已中斷"
       },
       "reason": {
-        "originalUnavailable": "原文件不可用或已更改",
-        "unsupported": "不支持转换",
-        "sharedPreview": "其他文件也在使用此预览",
-        "unsafePreview": "预览路径不安全",
-        "unreadablePreview": "无法读取预览",
-        "inUse": "预览正在使用中",
-        "busy": "媒体库维护正在进行",
-        "removalFailed": "无法移除预览",
-        "changed": "视频在评估后已更改"
+        "originalUnavailable": "原始檔案無法使用或已變更",
+        "unsupported": "不支援轉換",
+        "sharedPreview": "其他檔案也在使用此預覽",
+        "unsafePreview": "預覽路徑不安全",
+        "unreadablePreview": "無法讀取預覽",
+        "inUse": "預覽正在使用中",
+        "busy": "媒體庫維護正在進行中",
+        "removalFailed": "無法移除預覽",
+        "changed": "影片在評估後已變更"
       }
     },
     "generation": {
-      "title": "将现有视频切换为已保存的预览",
-      "description": "新视频会在需要时使用已保存的预览。仍有 {count} 个现有视频使用流式播放。",
-      "assess": "检查视频",
-      "previewsToGenerate": "需要生成的预览",
-      "confirmTitle": "切换为已保存的预览？",
-      "confirmAction": "生成预览并切换",
-      "confirmNote": "生成预览需要时间和磁盘空间。需要预览的视频在预览就绪前仍使用流式播放。",
-      "noEligibleVideos": "这些来源中没有可切换的视频。",
-      "assessing": "正在检查视频…",
-      "running": "正在生成预览并切换视频…",
-      "estimate": "已检查 {checked} 个视频。{videos} 个将切换，{files} 个需要生成预览。",
-      "result": "已将 {videos} 个视频切换为已保存的预览 · 已生成 {files} 个预览",
-      "dismissResult": "关闭预览生成结果",
-      "failed": "无法生成预览"
+      "title": "將現有影片切換為已儲存的預覽",
+      "description": "新影片會在需要時使用已儲存的預覽。仍有 {count} 部現有影片使用串流播放。",
+      "assess": "檢查影片",
+      "previewsToGenerate": "需要產生的預覽",
+      "confirmTitle": "切換為已儲存的預覽？",
+      "confirmAction": "產生預覽並切換",
+      "confirmNote": "產生預覽需要時間與磁碟空間。需要預覽的影片在預覽就緒前仍使用串流播放。",
+      "noEligibleVideos": "這些來源中沒有可切換的影片。",
+      "assessing": "正在檢查影片…",
+      "running": "正在產生預覽並切換影片…",
+      "estimate": "已檢查 {checked} 部影片。{videos} 部將切換，{files} 個需要產生預覽。",
+      "result": "已將 {videos} 部影片切換為已儲存的預覽 · 已產生 {files} 個預覽",
+      "dismissResult": "關閉預覽產生結果",
+      "failed": "無法產生預覽"
     }
   },
   "displayPreferences": {
     "appearance": {
-      "label": "外观",
-      "description": "为当前浏览器选择主题。应用默认会跟随设置中指定的主题。",
-      "appDefault": "应用默认"
+      "label": "外觀",
+      "description": "為目前瀏覽器選擇主題。應用程式預設會跟隨設定中指定的主題。",
+      "appDefault": "應用程式預設"
     },
     "done": "完成",
-    "title": "显示偏好设置",
-    "description": "更改会立即生效，并保存在当前浏览器中。",
+    "title": "顯示偏好設定",
+    "description": "變更會立即生效，並儲存在目前瀏覽器中。",
     "suggestedFolders": {
-      "label": "在桌面端显示推荐文件夹",
-      "description": "在宽屏上于首页旁显示推荐文件夹。关闭后，动态流将获得更多空间。"
+      "label": "在電腦版顯示推薦資料夾",
+      "description": "在寬螢幕上於首頁旁顯示推薦資料夾。關閉後，動態消息將獲得更多空間。"
     },
     "justifiedAlbumGrid": {
-      "label": "相册等高布局",
-      "description": "保留相册和应用文件夹中照片的原始宽高比，而不是将它们裁剪成统一的网格。"
+      "label": "相簿等高版面",
+      "description": "保留相簿與應用程式資料夾中相片的原始長寬比，而不是將它們裁切成統一的格狀。"
     },
     "fitTallMedia": {
-      "label": "将竖向媒体适配屏幕",
-      "description": "仅缩小高度超出桌面窗口的媒体。无论是否显示推荐文件夹均可使用。"
+      "label": "將直向媒體調整至適合螢幕",
+      "description": "僅縮小高度超出電腦視窗的媒體。無論是否顯示推薦資料夾皆可使用。"
     },
-    "saved": "已保存在当前浏览器中。",
-    "sessionOnly": "部分偏好设置无法保存在当前浏览器中。未保存的更改仅在本次会话中生效。"
+    "saved": "已儲存在目前瀏覽器中。",
+    "sessionOnly": "部分偏好設定無法儲存在目前瀏覽器中。未儲存的變更僅在本次工作階段中生效。"
   },
   "appearance": {
-  "title": "外观",
-    "description": "设置此实例的默认主题和强调色。",
-    "theme": "默认外观",
-    "instanceDefault": "实例默认",
-  "system": "跟随系统",
-  "light": "浅色",
-  "dark": "深色",
-  "accent": "强调色",
-  "accentHelp": "用于此实例的按钮、链接和突出显示。",
-  "blue": "蓝色",
-  "purple": "紫色",
-  "green": "绿色",
-  "orange": "橙色",
-  "rose": "玫瑰色",
-  "save": "保存外观",
-  "saving": "正在保存…",
-  "saved": "外观已保存。",
-  "saveError": "无法保存外观，请重试。",
-  "demoReadOnly": "公开演示中的外观设置为只读。使用更多 → 显示偏好设置来更改当前浏览器的主题。"
-},
+    "title": "外觀",
+    "description": "設定此執行個體的預設主題與強調色。",
+    "theme": "預設外觀",
+    "instanceDefault": "執行個體預設",
+    "system": "跟隨系統",
+    "light": "淺色",
+    "dark": "深色",
+    "accent": "強調色",
+    "accentHelp": "用於此執行個體的按鈕、連結與醒目提示。",
+    "blue": "藍色",
+    "purple": "紫色",
+    "green": "綠色",
+    "orange": "橘色",
+    "rose": "玫瑰色",
+    "save": "儲存外觀",
+    "saving": "正在儲存…",
+    "saved": "外觀已儲存。",
+    "saveError": "無法儲存外觀，請重試。",
+    "demoReadOnly": "公開示範中的外觀設定為唯讀。請使用更多 → 顯示偏好設定來變更目前瀏覽器的主題。"
+  },
   "sources": {
-    "title": "来源",
-    "description": "管理 Foldergram 中显示的本地文件夹和 Immich 媒体库。",
-    "connect": "连接来源",
-    "connectImmich": "连接 Immich",
+    "title": "來源",
+    "description": "管理 Foldergram 中顯示的本機資料夾與 Immich 媒體庫。",
+    "connect": "連線來源",
+    "connectImmich": "連線 Immich",
     "immichImageQuality": {
-      "label": "首页动态图片质量",
-      "standard": "标准（默认）",
-      "high": "高质量",
-      "description": "高质量模式在首页动态中加载静态照片预览，必要时回退到缩略图。预览会占用更多带宽和缓存空间。"
+      "label": "首頁動態圖片品質",
+      "standard": "標準（預設）",
+      "high": "高品質",
+      "description": "高品質模式會在首頁動態中載入靜態相片預覽，必要時退回至縮圖。預覽會佔用更多頻寬與快取空間。"
     },
     "syncNow": "立即同步",
-    "edit": "编辑",
+    "edit": "編輯",
     "local": {
-      "add": "添加本地文件夹",
-      "type": "本地文件夹",
-      "name": "名称",
-      "path": "服务器文件夹路径",
-      "pathHelp": "输入 Foldergram 服务器上文件夹的绝对路径。使用 Docker 时，请输入容器内的路径。",
-      "discoveryHelp": "Foldergram 会索引子文件夹中的媒体，并跳过直接存放在所选文件夹中的媒体。",
-      "readOnly": "原始文件只读",
-      "readOnlyHelp": "阻止 Foldergram 永久删除原始文件。仍可整理内容或将帖子移到回收站。",
-      "pathValid": "可以读取此路径。",
-      "sampled": "已检查前 1,000 个条目。",
-      "ignored": "已跳过根文件夹中的 {count} 个媒体文件。",
-      "validate": "验证路径",
-      "save": "保存更改",
-      "saveSync": "保存并同步",
-      "queued": "同步已排队。",
-      "saved": "已保存更改。",
+      "add": "新增本機資料夾",
+      "type": "本機資料夾",
+      "name": "名稱",
+      "path": "伺服器資料夾路徑",
+      "pathHelp": "輸入 Foldergram 伺服器上資料夾的絕對路徑。使用 Docker 時，請輸入容器內的路徑。",
+      "discoveryHelp": "Foldergram 會索引子資料夾中的媒體，並略過直接存放在所選資料夾中的媒體。",
+      "readOnly": "原始檔案唯讀",
+      "readOnlyHelp": "阻止 Foldergram 永久刪除原始檔案。仍可整理內容或將貼文移至垃圾桶。",
+      "pathValid": "可以讀取此路徑。",
+      "sampled": "已檢查前 1,000 個項目。",
+      "ignored": "已略過根資料夾中的 {count} 個媒體檔案。",
+      "validate": "驗證路徑",
+      "save": "儲存變更",
+      "saveSync": "儲存並同步",
+      "queued": "同步已排入佇列。",
+      "saved": "已儲存變更。",
       "disabled": "已停用",
       "syncing": "正在同步",
-      "review": "检查空文件夹",
-      "unavailable": "不可用",
-      "ready": "已连接",
-      "error": "需要处理",
+      "review": "檢查空資料夾",
+      "unavailable": "無法使用",
+      "ready": "已連線",
+      "error": "需要處理",
       "pending": "尚未同步",
-      "counts": "{assets} 个照片和视频 · {folders} 个文件夹",
+      "counts": "{assets} 張相片與影片 · {folders} 個資料夾",
       "progress": "正在同步… {progress}%",
-      "noMedia": "未找到媒体。请将照片或视频放进子文件夹后重新同步。",
-      "confirmEmpty": "确认文件夹已清空",
-      "changeTitle": "更新本地来源",
-      "emptyMessage": "确认已主动清空此文件夹？同步会从索引中移除缺失的项目。",
-      "disableMessage": "要停用此来源吗？再次启用之前，内容和共享链接将被隐藏。已保存的项目和缓存会保留。",
-      "removeMessage": "要移除此来源吗？Foldergram 会移除其索引、缓存、点赞、收藏关联和共享链接。原始文件会保留在磁盘上。",
-      "unavailableTitle": "本地来源不可用",
-      "unavailableMessage": "请检查驱动器或挂载点。已生成的缩略图和预览仍可使用。"
+      "noMedia": "找不到媒體。請將相片或影片放進子資料夾後重新同步。",
+      "confirmEmpty": "確認資料夾已清空",
+      "changeTitle": "更新本機來源",
+      "emptyMessage": "確定已主動清空此資料夾？同步會從索引中移除遺失的項目。",
+      "disableMessage": "要停用此來源嗎？再次啟用之前，內容與共享連結將被隱藏。已儲存的項目與快取會保留。",
+      "removeMessage": "要移除此來源嗎？Foldergram 會移除其索引、快取、按讚、收藏關聯與共享連結。原始檔案會保留在磁碟上。",
+      "unavailableTitle": "本機來源無法使用",
+      "unavailableMessage": "請檢查磁碟機或掛載點。已產生的縮圖與預覽仍可使用。"
     },
-    "unavailableTitle": "Immich 暂时不可用",
-    "unavailableMessage": "无法连接到你的 Immich 服务器。请确认服务器正在运行，然后重试。",
-    "reconnecting": "正在自动重新连接",
-    "checking": "正在检查…"
+    "unavailableTitle": "Immich 暫時無法使用",
+    "unavailableMessage": "無法連線至您的 Immich 伺服器。請確認伺服器正在執行，然後重試。",
+    "reconnecting": "正在自動重新連線",
+    "checking": "正在檢查…"
   },
   "common": {
     "cancel": "取消",
-    "close": "关闭",
-    "copy": "复制",
+    "close": "關閉",
+    "copy": "複製",
     "description": "描述",
-    "loadMore": "加载更多",
-    "loadingMore": "正在加载更多...",
-    "name": "名称",
+    "loadMore": "載入更多",
+    "loadingMore": "正在載入更多…",
+    "name": "名稱",
     "newFeature": "新功能",
-    "open": "打开",
-    "retry": "重试",
-    "save": "保存",
-    "saveChanges": "保存更改",
-    "saved": "已保存",
-    "saving": "保存中...",
-    "youAreCaughtUp": "你已经看到最新内容了",
-    "loading": "加载中...",
+    "open": "開啟",
+    "retry": "重試",
+    "save": "儲存",
+    "saveChanges": "儲存變更",
+    "saved": "已儲存",
+    "saving": "儲存中…",
+    "youAreCaughtUp": "您已經看到最新內容了",
+    "loading": "載入中…",
     "railViewer": {
-      "itemCountOne": "{count} 项",
-      "itemCountOther": "{count} 项",
+      "itemCountOne": "{count} 項",
+      "itemCountOther": "{count} 項",
       "latestDate": "最新 {date}",
-      "noRecentActivity": "最近没有活动"
+      "noRecentActivity": "最近沒有活動"
     },
-    "libraryUnavailableTitle": "图库存储不可用",
-    "libraryUnavailableReason": "已配置的图库存储不可用。",
-    "loadingContinues": "滚动到底部时会自动继续加载。",
-    "deleting": "正在删除...",
-    "loadingLabel": "正在加载{label}…"
+    "libraryUnavailableTitle": "圖庫儲存空間無法使用",
+    "libraryUnavailableReason": "已設定的圖庫儲存空間無法使用。",
+    "loadingContinues": "捲動到底部時會自動繼續載入。",
+    "deleting": "正在刪除…",
+    "loadingLabel": "正在載入{label}…"
   },
   "app": {
     "authLoading": {
-      "eyebrow": "访问保护",
-      "title": "正在检查访问权限",
-      "description": "正在加载当前密码保护状态。"
+      "eyebrow": "存取保護",
+      "title": "正在檢查存取權限",
+      "description": "正在載入目前的密碼保護狀態。"
     }
   },
   "auth": {
     "gate": {
-      "eyebrow": "共享密码",
-      "title": "解锁 Foldergram",
-      "passwordLabel": "密码",
-      "descriptionPassword": "此图库接受管理员密码或查看者密码进行本地访问。",
-      "descriptionAdmin": "此图库使用管理员密码进行本地和 homelab 访问保护。",
-      "placeholderPassword": "输入管理员或查看者密码",
-      "placeholderAdmin": "输入管理员密码",
-      "unlocking": "正在解锁...",
-      "unlock": "解锁图库",
-      "unableToSignIn": "无法登录。"
+      "eyebrow": "共享密碼",
+      "title": "解鎖 Foldergram",
+      "passwordLabel": "密碼",
+      "descriptionPassword": "此圖庫接受管理員密碼或檢視者密碼進行本機存取。",
+      "descriptionAdmin": "此圖庫使用管理員密碼進行本機與 homelab 存取保護。",
+      "placeholderPassword": "輸入管理員或檢視者密碼",
+      "placeholderAdmin": "輸入管理員密碼",
+      "unlocking": "正在解鎖…",
+      "unlock": "解鎖圖庫",
+      "unableToSignIn": "無法登入。"
     },
     "adminUnlock": {
-      "eyebrow": "管理员解锁",
-      "title": "解锁管理员访问",
-      "closeAria": "关闭管理员解锁对话框",
-      "description": "输入管理员密码以打开设置、回收站、扫描、重建工具和其他仅限管理员的操作。",
-      "passwordLabel": "管理员密码",
-      "placeholder": "输入管理员密码",
-      "unlocking": "正在解锁...",
-      "unlock": "解锁管理员",
-      "unableToUnlock": "无法解锁管理员访问。"
+      "eyebrow": "管理員解鎖",
+      "title": "解鎖管理員存取權",
+      "closeAria": "關閉管理員解鎖對話方塊",
+      "description": "輸入管理員密碼以開啟設定、垃圾桶、掃描、重建工具及其他僅限管理員的操作。",
+      "passwordLabel": "管理員密碼",
+      "placeholder": "輸入管理員密碼",
+      "unlocking": "正在解鎖…",
+      "unlock": "解鎖管理員",
+      "unableToUnlock": "無法解鎖管理員存取權。"
     }
   },
   "nav": {
-    "primary": "主导航",
-    "foldergramHome": "Foldergram 首页",
-    "home": "首页",
-    "reels": "短片",
-    "search": "搜索",
-    "library": "图库",
-    "places": "地点",
+    "primary": "主要導覽",
+    "foldergramHome": "Foldergram 首頁",
+    "home": "首頁",
+    "reels": "短影音",
+    "search": "搜尋",
+    "library": "圖庫",
+    "places": "地點",
     "collections": "收藏集",
     "more": "更多",
-    "trash": "回收站",
-    "settings": "设置",
-    "unlockAdmin": "解锁管理员",
-    "signOut": "退出登录",
-    "returnToPublicView": "返回公开视图",
-    "foldersSpotlight": "精选文件夹",
+    "trash": "垃圾桶",
+    "settings": "設定",
+    "unlockAdmin": "解鎖管理員",
+    "signOut": "登出",
+    "returnToPublicView": "返回公開檢視",
+    "foldersSpotlight": "精選資料夾",
     "likesAriaLabel": "{label} ({count})",
-    "folderPosts": "{count} 个帖子"
+    "folderPosts": "{count} 則貼文"
   },
   "settings": {
-    "eyebrow": "设置",
-    "title": "图库控制",
-    "description": "管理扫描、应用默认项、访问权限和图库索引。",
+    "eyebrow": "設定",
+    "title": "圖庫控制",
+    "description": "管理掃描、應用程式預設值、存取權限與圖庫索引。",
     "sections": {
-      "navigation": "设置分区",
+      "navigation": "設定分區",
       "library": {
-        "label": "扫描与图库",
-        "shortLabel": "扫描与图库",
-        "description": "索引媒体、重建缩略图并维护图库索引"
+        "label": "掃描與圖庫",
+        "shortLabel": "掃描與圖庫",
+        "description": "索引媒體、重建縮圖並維護圖庫索引"
       },
       "general": {
-        "label": "常规设置",
-        "description": "Stories 模式、排除文件夹和动态流默认项"
+        "label": "一般設定",
+        "description": "限時動態模式、排除資料夾與動態消息預設值"
       },
       "sources": {
-        "label": "媒体来源",
-        "description": "设置和管理本地文件夹与 Immich 集成。"
+        "label": "媒體來源",
+        "description": "設定並管理本機資料夾與 Immich 整合。"
       },
       "places": {
-        "label": "地点",
-        "description": "离线城市查找和地点分配"
+        "label": "地點",
+        "description": "離線城市查找與地點指派"
       },
       "access": {
-        "label": "安全与访问",
-        "shortLabel": "安全与访问",
-        "description": "密码锁和查看角色"
+        "label": "安全性與存取權",
+        "shortLabel": "安全性與存取權",
+        "description": "密碼鎖與檢視角色"
       },
       "status": {
-        "label": "系统状态",
-        "description": "存储概览和扫描历史"
+        "label": "系統狀態",
+        "description": "儲存空間概覽與掃描歷史"
       }
     },
     "places": {
       "banner": {
-        "title": "基于照片 GPS 数据的地点",
-        "description": "按离线城市和位置标签对带 GPS 的照片进行分组。",
-        "helper": "准备本地 GeoNames 数据集，然后为图库中已有的照片重建地点分配。",
-        "setup": "设置地点",
-        "dismissAria": "关闭地点公告",
-        "availableLater": "下载是可选的，之后也可以继续在设置中的“地点”标签页里使用。"
+        "title": "依相片 GPS 資料分類的地點",
+        "description": "按離線城市與位置標籤將含有 GPS 的相片分組。",
+        "helper": "準備本機 GeoNames 資料集，然後為圖庫中已有的相片重建地點指派。",
+        "setup": "設定地點",
+        "dismissAria": "關閉地點公告",
+        "availableLater": "下載是選用的，之後也可以繼續在設定中的「地點」分頁裡使用。"
       },
       "section": {
-        "title": "离线地点",
-        "description": "准备 GeoNames 城市数据，然后根据现有照片坐标重建地点链接。",
-        "prepared": "已准备",
-        "notPrepared": "未准备",
-        "datasetLabel": "数据集",
-        "rowsLabel": "行数",
-        "notImported": "未导入",
-        "importedAt": "已导入于 {value}。",
+        "title": "離線地點",
+        "description": "準備 GeoNames 城市資料，然後根據現有相片座標重建地點連結。",
+        "prepared": "已準備",
+        "notPrepared": "未準備",
+        "datasetLabel": "資料集",
+        "rowsLabel": "資料筆數",
+        "notImported": "未匯入",
+        "importedAt": "已匯入於 {value}。",
         "fallbackDataset": "GeoNames cities500",
-        "prepareButton": "准备地理数据",
-        "preparingButton": "准备中...",
-        "rebuildButton": "重建地点分配",
-        "rebuildingButton": "重建中...",
-        "loadStatusError": "无法加载地点状态",
+        "prepareButton": "準備地理資料",
+        "preparingButton": "準備中…",
+        "rebuildButton": "重建地點指派",
+        "rebuildingButton": "重建中…",
+        "loadStatusError": "無法載入地點狀態",
         "actions": {
-          "ready": "离线地点数据已就绪。",
-          "prepareError": "无法准备离线地点数据。",
-          "rebuilt": "已为 {processed} 篇帖子中的 {assigned} 篇重建地点。",
-          "rebuildError": "无法重建地点分配。"
+          "ready": "離線地點資料已就緒。",
+          "prepareError": "無法準備離線地點資料。",
+          "rebuilt": "已為 {processed} 則貼文中的 {assigned} 則重建地點。",
+          "rebuildError": "無法重建地點指派。"
         }
       }
     },
     "general": {
       "migration": {
-        "eyebrow": "Stories 迁移",
-        "title": "此图库可能已经在使用名为 stories 的文件夹",
-        "description": "Foldergram 现在默认可以将 stories/ 视为资料 stories 和精选内容。请选择保留旧版文件夹行为，或切换到新的保留 stories 模式，然后重新扫描图库。",
-        "dismissAria": "关闭 stories 迁移提示",
-        "useFeature": "使用 Stories 功能",
-        "keepLegacy": "保留旧版行为",
-        "helper": "先在这里选择模式，再在下方保存。随后运行一次图库扫描，让索引后的文件夹结构与之匹配。",
-        "helperSaving": "请先等待当前设置更新完成。"
+        "eyebrow": "Stories 移轉",
+        "title": "此圖庫可能已經在使用名為 stories 的資料夾",
+        "description": "Foldergram 現在預設可以將 stories/ 視為個人檔案限時動態與精選內容。請選擇保留舊版資料夾行為，或切換至新的保留 stories 模式，然後重新掃描圖庫。",
+        "dismissAria": "關閉 stories 移轉提示",
+        "useFeature": "使用限時動態功能",
+        "keepLegacy": "保留舊版行為",
+        "helper": "先在此選擇模式，再於下方儲存。隨後執行一次圖庫掃描，讓索引後的資料夾結構與之相符。",
+        "helperSaving": "請先等待目前的設定更新完成。"
       },
       "carouselsMigration": {
-        "eyebrow": "轮播迁移",
-        "title": "此图库可能已使用名为 carousels 的文件夹",
-        "description": "请选择 AppFolder/carousels 用于创建多媒体帖子，还是继续作为普通文件夹。",
-        "useFeature": "使用轮播帖子",
-        "keepFolders": "保留普通文件夹",
-        "helper": "请在此选择模式并在下方保存。随后运行一次图库扫描，使已索引文件夹与轮播帖子保持一致。"
+        "eyebrow": "輪播移轉",
+        "title": "此圖庫可能已使用名為 carousels 的資料夾",
+        "description": "請選擇 AppFolder/carousels 要用於建立多媒體貼文，還是繼續作為一般資料夾。",
+        "useFeature": "使用輪播貼文",
+        "keepFolders": "保留一般資料夾",
+        "helper": "請在此選擇模式並於下方儲存。隨後執行一次圖庫掃描，使已索引資料夾與輪播貼文保持一致。"
       },
       "carouselsAnnouncement": {
-        "title": "轮播帖子",
-        "headline": "保留的 carousels/ 文件夹可以将多个媒体文件组合成一个帖子",
-        "description": "在 AppFolder/carousels 中为每个轮播创建一个直接子文件夹，然后在其中直接放入 2–20 个图片、动图或视频。幻灯片按文件名的自然顺序排列，第一项将作为封面。数字文件名前缀并非必需。",
-        "dismissAria": "关闭轮播帖子公告",
-        "showStructure": "查看轮播目录结构",
-        "hideStructure": "隐藏轮播目录结构"
+        "title": "輪播貼文",
+        "headline": "保留的 carousels/ 資料夾可以將多個媒體檔案組合成一則貼文",
+        "description": "在 AppFolder/carousels 中為每個輪播建立一個直接子資料夾，然後在其中直接放入 2–20 張圖片、動圖或影片。投影片會按檔名的自然順序排列，第一項將作為封面。不一定要加上數字檔名前綴。",
+        "dismissAria": "關閉輪播貼文公告",
+        "showStructure": "檢視輪播目錄結構",
+        "hideStructure": "隱藏輪播目錄結構"
       },
       "announcement": {
-        "title": "Stories",
-        "headline": "保留的 stories/ 文件夹可以驱动应用文件夹的 Stories",
-        "description": "将直接媒体放入 AppFolder/stories 作为头像 story 集合，并使用直接子文件夹作为精选圆圈。嵌套文件夹会保留在同一个精选胶囊中。",
-        "dismissAria": "关闭 stories 公告",
-        "showStructure": "查看目录结构",
-        "hideStructure": "隐藏目录结构"
+        "title": "限時動態",
+        "headline": "保留的 stories/ 資料夾可驅動應用程式資料夾的限時動態",
+        "description": "將直接媒體放入 AppFolder/stories 作為頭像限時動態集合，並使用直接子資料夾作為精選圓圈。巢狀資料夾會保留在同一個精選膠囊中。",
+        "dismissAria": "關閉限時動態公告",
+        "showStructure": "檢視目錄結構",
+        "hideStructure": "隱藏目錄結構"
       },
       "card": {
-        "title": "常规设置",
-        "description": "适用于语言、嵌套文件夹标题、stories 文件夹、排除文件夹、首页、短片和应用文件夹的全局默认项。"
+        "title": "一般設定",
+        "description": "適用於語言、巢狀資料夾標題、stories 資料夾、排除資料夾、首頁、短影音與應用程式資料夾的全域預設值。"
       },
       "language": {
-        "label": "应用语言",
-        "description": "选择此设备上用于导航、对话框和其他已翻译应用界面的语言。",
-        "helper": "会立即在当前浏览器中生效。在下方保存更改后，所选语言也会成为整个应用的默认语言。缺失翻译时会回退到英文。",
-        "overrideNotice": "应用默认语言是{savedLabel}。当前浏览器正通过仅限此浏览器的设置临时使用{currentLabel}。保存更改即可将{currentLabel}设为默认语言。",
-        "selectLabel": "应用语言",
+        "label": "應用程式語言",
+        "description": "選擇此裝置上用於導覽、對話方塊及其他已翻譯介面的語言。",
+        "helper": "會立即在目前瀏覽器中生效。於下方儲存變更後，所選語言也會成為整個應用程式的預設語言。缺少翻譯時會退回至英文。",
+        "overrideNotice": "應用程式預設語言為{savedLabel}。目前瀏覽器正透過僅限此瀏覽器的設定暫時使用{currentLabel}。儲存變更即可將{currentLabel}設為預設語言。",
+        "selectLabel": "應用程式語言",
         "options": {
-          "en": "英语",
-          "es": "西班牙语",
-          "zh": "中文",
-          "de": "德语"
+          "en": "英文",
+          "es": "西班牙文",
+          "zh": "繁體中文",
+          "de": "德文"
         }
       },
       "homeFeed": {
-        "label": "首页动态流排序",
-        "description": "选择首页打开时显示的首个动态流模式。",
-        "closeMenuAria": "关闭首页动态流排序菜单",
+        "label": "首頁動態消息排序",
+        "description": "選擇首頁開啟時顯示的第一個動態消息模式。",
+        "closeMenuAria": "關閉首頁動態消息排序選單",
         "options": {
           "random": {
-            "label": "随机",
-            "description": "稳定洗牌。"
+            "label": "隨機",
+            "description": "穩定隨機排序。"
           },
           "recent": {
             "label": "最新",
-            "description": "最新内容优先。"
+            "description": "最新內容優先。"
           },
           "rediscover": {
-            "label": "重新发现",
-            "description": "让较早的精选内容再次出现。"
+            "label": "重新發現",
+            "description": "讓較早的精選內容再次出現。"
           }
         }
       },
       "reelsFeed": {
-        "label": "短片动态流排序",
-        "description": "选择打开短片时使用的默认队列样式。",
-        "closeMenuAria": "关闭短片动态流排序菜单",
+        "label": "短影音動態排序",
+        "description": "選擇開啟短影音時使用的預設佇列樣式。",
+        "closeMenuAria": "關閉短影音動態排序選單",
         "options": {
           "random": {
-            "label": "随机",
-            "description": "稳定的会话洗牌。"
+            "label": "隨機",
+            "description": "穩定的工作階段隨機排序。"
           },
           "recent": {
             "label": "最新",
-            "description": "最新视频优先。"
+            "description": "最新影片優先。"
           },
           "recommended": {
-            "label": "推荐",
-            "description": "按偏好排序的混合队列。"
+            "label": "推薦",
+            "description": "依偏好排序的混合佇列。"
           }
         }
       },
       "folderOrder": {
-        "label": "应用文件夹照片顺序",
-        "description": "选择应用文件夹内照片的默认排序方式。",
-        "closeMenuAria": "关闭应用文件夹照片顺序菜单",
+        "label": "應用程式資料夾相片順序",
+        "description": "選擇應用程式資料夾內相片的預設排序方式。",
+        "closeMenuAria": "關閉應用程式資料夾相片順序選單",
         "options": {
           "newest": {
-            "label": "最新优先",
-            "description": "较新的照片显示在前。"
+            "label": "最新優先",
+            "description": "較新的相片顯示在前。"
           },
           "oldest": {
-            "label": "最旧优先",
-            "description": "较早的照片显示在前。"
+            "label": "最舊優先",
+            "description": "較早的相片顯示在前。"
           }
         }
       },
       "nestedFolderTitle": {
-        "label": "嵌套文件夹标题格式",
-        "description": "选择整个应用中嵌套应用文件夹的显示名称方式。此项只影响展示。",
-        "closeMenuAria": "关闭嵌套文件夹标题格式菜单",
+        "label": "巢狀資料夾標題格式",
+        "description": "選擇整個應用程式中巢狀資料夾的名稱顯示方式。此項只影響顯示。",
+        "closeMenuAria": "關閉巢狀資料夾標題格式選單",
         "options": {
           "folder": {
-            "label": "仅文件夹名称",
-            "description": "只显示当前文件夹名称。"
+            "label": "僅資料夾名稱",
+            "description": "只顯示目前的資料夾名稱。"
           },
           "parentPlusFolder": {
-            "label": "父级 + 文件夹名称",
-            "description": "为嵌套文件夹加上其直接父级前缀。"
+            "label": "上層 + 資料夾名稱",
+            "description": "為巢狀資料夾加上其直接上層名稱前綴。"
           }
         }
       },
       "storiesMode": {
-        "label": "将 stories 文件夹视为普通应用文件夹",
-        "scanRequired": "需要扫描",
-        "explainAria": "解释 stories 文件夹设置",
-        "explainDescription": "关闭此选项时，AppFolder/stories 会成为头像 stories 和精选圆圈的来源。仅当名称恰好为 stories 的文件夹应继续在整个应用中表现为普通文件夹时，才应开启此选项。",
-        "toggleLabel": "切换 stories 文件夹行为",
-        "enabledDescription": "旧版模式已启用。stories 文件夹会继续在所有位置作为普通应用文件夹。",
-        "disabledDescription": "保留 stories 模式已启用。AppFolder/stories 会驱动头像 stories 和精选圆圈。"
+        "label": "將 stories 資料夾視為一般應用程式資料夾",
+        "scanRequired": "需要掃描",
+        "explainAria": "說明 stories 資料夾設定",
+        "explainDescription": "關閉此選項時，AppFolder/stories 會成為頭像限時動態與精選圓圈的來源。僅當名稱恰好為 stories 的資料夾應繼續在整個應用程式中表現為一般資料夾時，才應開啟此選項。",
+        "toggleLabel": "切換 stories 資料夾行為",
+        "enabledDescription": "舊版模式已啟用。stories 資料夾會繼續在所有位置作為一般應用程式資料夾。",
+        "disabledDescription": "保留 stories 模式已啟用。AppFolder/stories 會驅動頭像限時動態與精選圓圈。"
       },
       "carouselsMode": {
-        "label": "将 carousels 文件夹视为普通应用文件夹",
-        "toggleLabel": "切换 carousels 文件夹行为",
-        "enabledDescription": "旧版模式已启用。carousels 文件夹仍是普通应用文件夹。",
-        "disabledDescription": "轮播模式已启用。AppFolder/carousels 的每个直接子文件夹会成为一篇帖子。"
+        "label": "將 carousels 資料夾視為一般應用程式資料夾",
+        "toggleLabel": "切換 carousels 資料夾行為",
+        "enabledDescription": "舊版模式已啟用。carousels 資料夾仍是一般應用程式資料夾。",
+        "disabledDescription": "輪播模式已啟用。AppFolder/carousels 的每個直接子資料夾會成為一則貼文。"
       },
       "allowDownloads": {
-        "label": "显示下载按钮",
-        "toggleLabel": "切换下载按钮",
-        "description": "显示用于下载原始图片和视频的按钮。隐藏这些按钮不会阻止访问原始文件，也无法防止复制媒体。"
+        "label": "顯示下載按鈕",
+        "toggleLabel": "切換下載按鈕",
+        "description": "顯示用於下載原始圖片與影片的按鈕。隱藏這些按鈕不會阻止存取原始檔案，也無法防止複製媒體。"
       },
       "excludedFolders": {
-        "label": "排除的源文件夹",
-        "description": "按名称或图库根目录下的精确相对路径跳过匹配文件夹。隐藏路径和应用管理的存储仍会自动排除。",
-        "customRules": "自定义规则",
-        "envRulesLabel": "只读环境规则",
-        "envRulesDescription": "在 .env 或 Docker 中更改 GALLERY_EXCLUDED_FOLDERS 并重启应用，即可更新这些规则。",
-        "envRulesEmpty": "当前未配置任何环境变量支持的文件夹排除规则。",
-        "activeRulesLabel": "当前生效的已保存规则",
-        "activeRulesDescription": "这里会合并文本区域中保存的规则与所有环境变量支持的条目。新的文本区域编辑会在保存后显示在这里。",
-        "activeRulesEmpty": "当前没有生效的已保存或环境变量支持的文件夹排除规则。"
+        "label": "排除的來源資料夾",
+        "description": "按名稱或圖庫根目錄下的精確相對路徑略過符合的資料夾。隱藏路徑與應用程式管理的儲存空間仍會自動排除。",
+        "customRules": "自訂規則",
+        "envRulesLabel": "唯讀環境規則",
+        "envRulesDescription": "在 .env 或 Docker 中變更 GALLERY_EXCLUDED_FOLDERS 並重新啟動應用程式，即可更新這些規則。",
+        "envRulesEmpty": "目前未設定任何環境變數支援的資料夾排除規則。",
+        "activeRulesLabel": "目前生效的已儲存規則",
+        "activeRulesDescription": "這裡會合併文字區域中儲存的規則與所有環境變數支援的項目。新的文字區域編輯會在儲存後顯示在這裡。",
+        "activeRulesEmpty": "目前沒有生效的已儲存或環境變數支援的資料夾排除規則。"
       },
       "actionNote": {
-        "loading": "正在加载当前应用偏好...",
-        "excludedAndOther": "将文件夹排除规则与其他全局更改一起保存。随后运行一次图库扫描，以便保留文件夹模式和排除文件夹正确重新索引。",
-        "excludedOnly": "这只会保存自定义排除文件夹。随后运行一次图库扫描，以便这些文件夹从索引中消失。",
-        "storiesAndDefaults": "将文件夹行为与更新后的全局默认项一起保存。随后运行一次图库扫描，以重新索引受影响的文件夹。",
-        "storiesOnly": "这会保存保留文件夹的处理方式。随后运行一次图库扫描，以所选模式重新建立索引。",
-        "multipleDefaults": "一起保存这些全局默认项。语言会立即在当前浏览器中生效；首页访问者仍可在主页上切换模式；短片、应用文件夹和嵌套文件夹标题使用应用默认项。",
-        "languageOnly": "这会立即更改当前浏览器中的语言。如需让所选语言也成为整个应用的默认语言，请再保存一次。",
-        "homeOnly": "这会更新此应用首页打开时显示的首个动态流模式。访问者仍可从主页切换模式。",
-        "reelsOnly": "这会更新此应用打开短片时使用的队列样式。访问者无法从短片页面切换模式。",
-        "folderOnly": "这会更新应用文件夹网格使用的默认照片顺序。",
-        "nestedFolderTitleOnly": "这会更新整个应用中嵌套应用文件夹的标签显示方式。",
-        "carouselReconciliation": "轮播文件夹模式已保存。请完成上方提示的图库操作，将其应用到索引。",
-        "idle": "这些是当前适用于语言、首页、短片、应用文件夹、嵌套文件夹标题、stories 文件夹、轮播文件夹和排除文件夹的全局默认项。"
+        "loading": "正在載入目前的應用程式偏好設定…",
+        "excludedAndOther": "將資料夾排除規則與其他全域變更一起儲存。隨後執行一次圖庫掃描，以便保留資料夾模式與排除資料夾正確重新索引。",
+        "excludedOnly": "這只會儲存自訂排除資料夾。隨後執行一次圖庫掃描，以便這些資料夾從索引中消失。",
+        "storiesAndDefaults": "將資料夾行為與更新後的全域預設值一起儲存。隨後執行一次圖庫掃描，以重新索引受影響的資料夾。",
+        "storiesOnly": "這會儲存保留資料夾的處理方式。隨後執行一次圖庫掃描，以所選模式重新建立索引。",
+        "multipleDefaults": "一起儲存這些全域預設值。語言會立即在目前瀏覽器中生效；首頁訪客仍可在首頁切換模式；短影音、應用程式資料夾與巢狀資料夾標題使用應用程式預設值。",
+        "languageOnly": "這會立即變更目前瀏覽器中的語言。如需讓所選語言也成為整個應用程式的預設語言，請再儲存一次。",
+        "homeOnly": "這會更新此應用程式首頁開啟時顯示的第一個動態消息模式。訪客仍可從首頁切換模式。",
+        "reelsOnly": "這會更新此應用程式開啟短影音時使用的佇列樣式。訪客無法從短影音頁面切換模式。",
+        "folderOnly": "這會更新應用程式資料夾格狀檢視使用的預設相片順序。",
+        "nestedFolderTitleOnly": "這會更新整個應用程式中巢狀資料夾的標籤顯示方式。",
+        "carouselReconciliation": "輪播資料夾模式已儲存。請完成上方提示的圖庫操作，將其套用至索引。",
+        "idle": "這些是目前適用於語言、首頁、短影音、應用程式資料夾、巢狀資料夾標題、stories 資料夾、輪播資料夾與排除資料夾的全域預設值。"
       },
       "rescanNotice": {
-        "rebuildRequired": "保存这些更改后，请重建图库索引，以便将所选文件夹行为应用到当前图库位置。",
-        "pendingRebuild": "请重建图库索引，以将已保存的轮播文件夹模式应用到当前图库位置。",
-        "pendingCarousels": "请运行一次图库扫描，将已保存的轮播文件夹模式应用到已索引的文件夹和帖子。",
-        "excludedAndStories": "保存这些更改后，请运行一次图库扫描，以更新保留文件夹行为和排除文件夹。",
-        "excludedOnly": "保存此更改后，请先运行一次图库扫描，再期待排除文件夹从索引中消失。",
-        "storiesOnly": "保存此更改后，请先运行一次图库扫描，再期待 stories 文件夹、头像 stories 或精选内容更新。",
-        "carouselsOnly": "保存此更改后，请先运行一次图库扫描，再期待轮播帖子或 carousels 文件夹更新。",
-        "storiesAndCarousels": "保存这些更改后，请先运行一次图库扫描，再期待 stories 和 carousels 文件夹行为更新。"
+        "rebuildRequired": "儲存這些變更後，請重建圖庫索引，以便將所選資料夾行為套用至目前的圖庫位置。",
+        "pendingRebuild": "請重建圖庫索引，以將已儲存的輪播資料夾模式套用至目前的圖庫位置。",
+        "pendingCarousels": "請執行一次圖庫掃描，將已儲存的輪播資料夾模式套用至已索引的資料夾與貼文。",
+        "excludedAndStories": "儲存這些變更後，請執行一次圖庫掃描，以更新保留資料夾行為與排除資料夾。",
+        "excludedOnly": "儲存此變更後，請先執行一次圖庫掃描，再預期排除資料夾從索引中消失。",
+        "storiesOnly": "儲存此變更後，請先執行一次圖庫掃描，再預期 stories 資料夾、頭像限時動態或精選內容更新。",
+        "carouselsOnly": "儲存此變更後，請先執行一次圖庫掃描，再預期輪播貼文或 carousels 資料夾更新。",
+        "storiesAndCarousels": "儲存這些變更後，請先執行一次圖庫掃描，再預期 stories 與 carousels 資料夾行為更新。"
       },
       "feedback": {
-        "folderRulesSavedRebuild": "文件夹行为已保存。请重建图库索引，以将其应用到当前图库位置。",
-        "settingsAndFolderRulesSaved": "设置已保存。请运行一次图库扫描以应用文件夹规则更改。",
-        "folderRulesSaved": "文件夹行为已保存。请运行一次图库扫描以应用这些更改。",
-        "excludedFoldersSaved": "排除文件夹已保存。请运行一次图库扫描以应用它们。",
-        "settingsAndStoriesSaved": "设置已保存。请运行一次图库扫描以应用 stories 文件夹更改。",
-        "storiesSaved": "stories 文件夹行为已保存。请运行一次图库扫描以应用它。",
-        "carouselsSaved": "轮播文件夹处理方式已保存。请运行一次图库扫描以应用更改。",
-        "defaultsSaved": "全局默认项已更新。",
-        "languageSaved": "应用语言默认值已保存为{label}。",
-        "homeSaved": "首页现在会以 {label} 打开。",
-        "reelsSaved": "短片现在会以 {label} 打开。",
-        "folderOrderSaved": "应用文件夹现在会以 {label} 打开。",
-        "nestedFolderTitleSaved": "嵌套应用文件夹现在使用 {label}。",
-        "allowDownloadsSaved": "下载按钮的显示设置已保存。",
+        "folderRulesSavedRebuild": "資料夾行為已儲存。請重建圖庫索引，以將其套用至目前的圖庫位置。",
+        "settingsAndFolderRulesSaved": "設定已儲存。請執行一次圖庫掃描以套用資料夾規則變更。",
+        "folderRulesSaved": "資料夾行為已儲存。請執行一次圖庫掃描以套用這些變更。",
+        "excludedFoldersSaved": "排除資料夾已儲存。請執行一次圖庫掃描以套用。",
+        "settingsAndStoriesSaved": "設定已儲存。請執行一次圖庫掃描以套用 stories 資料夾變更。",
+        "storiesSaved": "stories 資料夾行為已儲存。請執行一次圖庫掃描以套用。",
+        "carouselsSaved": "輪播資料夾處理方式已儲存。請執行一次圖庫掃描以套用變更。",
+        "defaultsSaved": "全域預設值已更新。",
+        "languageSaved": "應用程式預設語言已儲存為{label}。",
+        "homeSaved": "首頁現在會以 {label} 開啟。",
+        "reelsSaved": "短影音現在會以 {label} 開啟。",
+        "folderOrderSaved": "應用程式資料夾現在會以 {label} 開啟。",
+        "nestedFolderTitleSaved": "巢狀應用程式資料夾現在使用 {label}。",
+        "allowDownloadsSaved": "下載按鈕的顯示設定已儲存。",
         "parts": {
-          "appLanguage": "应用语言",
-          "excludedFolders": "排除文件夹",
-          "storiesFolderHandling": "stories 文件夹行为",
-          "carouselsFolderHandling": "轮播文件夹处理",
-          "allowDownloads": "下载按钮",
-          "homeFeedDefault": "首页动态默认项",
-          "reelsFeedDefault": "短片默认项",
-          "appFolderOrder": "应用文件夹顺序",
-          "nestedFolderTitles": "嵌套文件夹标题"
+          "appLanguage": "應用程式語言",
+          "excludedFolders": "排除資料夾",
+          "storiesFolderHandling": "stories 資料夾行為",
+          "carouselsFolderHandling": "輪播資料夾處理",
+          "allowDownloads": "下載按鈕",
+          "homeFeedDefault": "首頁動態預設值",
+          "reelsFeedDefault": "短影音預設值",
+          "appFolderOrder": "應用程式資料夾順序",
+          "nestedFolderTitles": "巢狀資料夾標題"
         }
       },
       "errors": {
-        "validateExcludedFolders": "无法验证已排除文件夹规则。",
-        "update": "无法更新常规设置。",
-        "partialUpdate": "部分设置已保存（{parts}），但更新未能完成：{message}",
-        "excludedFoldersEmpty": "排除文件夹规则不能为空。"
+        "validateExcludedFolders": "無法驗證排除資料夾規則。",
+        "update": "無法更新一般設定。",
+        "partialUpdate": "部分設定已儲存（{parts}），但更新未能完成：{message}",
+        "excludedFoldersEmpty": "排除資料夾規則不能為空。"
       }
     },
     "library": {
       "legacyMigration": {
-        "title": "旧版派生资源迁移待处理",
-        "messageOne": "{count} 条已索引媒体记录仍在使用旧的镜像缩略图和预览路径。运行扫描即可将其迁移到资源键存储。",
-        "messageOther": "{count} 条已索引媒体记录仍在使用旧的镜像缩略图和预览路径。运行扫描即可将它们迁移到资源键存储。"
+        "title": "舊版衍生檔案移轉待處理",
+        "messageOne": "{count} 筆已索引媒體記錄仍在使用舊的鏡像縮圖與預覽路徑。執行掃描即可將其移轉至資源鍵儲存空間。",
+        "messageOther": "{count} 筆已索引媒體記錄仍在使用舊的鏡像縮圖與預覽路徑。執行掃描即可將它們移轉至資源鍵儲存空間。"
       },
       "carouselReconciliation": {
-        "title": "轮播文件夹更新待处理",
-        "scanDescription": "已保存的轮播文件夹模式尚未应用到索引。请运行扫描以更新文件夹和帖子。",
-        "rebuildDescription": "已保存的轮播文件夹模式尚未应用到索引。请使用下方的“重建图库索引”，将其应用到当前图库位置。"
+        "title": "輪播資料夾更新待處理",
+        "scanDescription": "已儲存的輪播資料夾模式尚未套用至索引。請執行掃描以更新資料夾與貼文。",
+        "rebuildDescription": "已儲存的輪播資料夾模式尚未套用至索引。請使用下方的「重建圖庫索引」，將其套用至目前的圖庫位置。"
       },
       "heicImport": {
-        "label": "导入 HEIC/HEIF 照片",
-        "experimental": "实验性",
-        "description": "包含本地来源中受支持的 HEIC/HEIF 照片。启用后请运行扫描。",
-        "managed": "由环境变量管理。",
-        "loading": "正在加载 HEIC 导入设置…",
-        "saving": "正在保存 HEIC 导入设置…",
-        "saved": "HEIC 导入设置已保存。",
-        "busy": "请等待当前扫描或重建完成。",
-        "loadError": "无法加载 HEIC 导入设置。",
-        "saveError": "无法保存 HEIC 导入设置。"
+        "label": "匯入 HEIC/HEIF 相片",
+        "experimental": "實驗性",
+        "description": "包含本機來源中支援的 HEIC/HEIF 相片。啟用後請執行掃描。",
+        "managed": "由環境變數管理。",
+        "loading": "正在載入 HEIC 匯入設定…",
+        "saving": "正在儲存 HEIC 匯入設定…",
+        "saved": "HEIC 匯入設定已儲存。",
+        "busy": "請等待目前的掃描或重建完成。",
+        "loadError": "無法載入 HEIC 匯入設定。",
+        "saveError": "無法儲存 HEIC 匯入設定。"
       },
       "scanCard": {
-        "title": "扫描图库",
-        "description": "扫描新增、更新和删除的媒体。选择修复派生文件还会检查未更改媒体对应的已生成文件。"
+        "title": "掃描圖庫",
+        "description": "掃描新增、更新與刪除的媒體。選擇修復衍生檔案還會檢查未變更媒體所對應的已產生檔案。"
       },
       "statusLabel": {
-        "storageUnavailable": "存储不可用",
-        "scanInProgress": "扫描进行中",
-        "rebuildActive": "重建进行中",
-        "ready": "就绪"
+        "storageUnavailable": "儲存空間無法使用",
+        "scanInProgress": "掃描進行中",
+        "rebuildActive": "重建進行中",
+        "ready": "就緒"
       },
       "scanButton": {
-        "active": "正在扫描图库...",
-        "changes": "扫描更改",
-        "repair": "扫描并修复派生文件"
+        "active": "正在掃描圖庫…",
+        "changes": "掃描變更",
+        "repair": "掃描並修復衍生檔案"
       },
       "scanActionNote": {
-        "loading": "正在加载当前图库状态...",
-        "rebuildRequired": "由于图库位置已更改，请先重建图库索引。",
-        "otherTaskActive": "当前还有其他图库任务正在运行。实时进度显示在扫描图库卡片中。",
-        "progress": "实时进度显示在扫描图库卡片中。",
-        "progressChanges": "正在扫描图库更改。实时进度显示在扫描图库卡片中。",
-        "progressRepair": "正在扫描更改并修复派生文件。实时进度显示在扫描图库卡片中。",
-        "legacyMigration": "运行扫描可将旧的镜像缩略图和预览图迁移到资源键存储布局。",
-        "carouselReconciliation": "运行扫描，将已保存的轮播文件夹模式应用到已索引的文件夹和帖子。",
-        "idle": "两种操作都会发现图库更改。修复还会检查未更改媒体对应的已生成文件。"
+        "loading": "正在載入目前的圖庫狀態…",
+        "rebuildRequired": "由於圖庫位置已變更，請先重建圖庫索引。",
+        "otherTaskActive": "目前還有其他圖庫任務正在執行。即時進度顯示在掃描圖庫卡片中。",
+        "progress": "即時進度顯示在掃描圖庫卡片中。",
+        "progressChanges": "正在掃描圖庫變更。即時進度顯示在掃描圖庫卡片中。",
+        "progressRepair": "正在掃描變更並修復衍生檔案。即時進度顯示在掃描圖庫卡片中。",
+        "legacyMigration": "執行掃描可將舊的鏡像縮圖與預覽圖移轉至資源鍵儲存版面。",
+        "carouselReconciliation": "執行掃描，將已儲存的輪播資料夾模式套用至已索引的資料夾與貼文。",
+        "idle": "兩種操作都會偵測圖庫變更。修復還會檢查未變更媒體所對應的已產生檔案。"
       },
       "thumbnailCard": {
-        "title": "重新生成缩略图",
-        "description": "仅从已索引媒体重建动态流和资料缩略图以及视频封面。原始文件不会受到影响。"
+        "title": "重新產生縮圖",
+        "description": "僅從已索引媒體重建動態消息、個人檔案縮圖與影片封面。原始檔案不會受到影響。"
       },
       "thumbnailButton": {
-        "active": "正在重新生成...",
-        "idle": "重新生成缩略图"
+        "active": "正在重新產生…",
+        "idle": "重新產生縮圖"
       },
       "thumbnailActionNote": {
-        "loading": "正在加载当前图库状态...",
-        "rebuildRequired": "在为新的图库位置重建索引之前，此操作不可用。",
-        "progress": "实时进度显示在扫描图库卡片中。",
-        "rebuildActive": "请先等待完整重建完成。",
-        "scanActive": "请先等待当前扫描完成。",
-        "legacyMigration": "此操作会保留当前缩略图路径，不会迁移旧的镜像衍生资源。请改为运行“扫描图库”以将其迁移到资源键存储。",
-        "idle": "需要更快的纯缩略图刷新时可使用此操作。"
+        "loading": "正在載入目前的圖庫狀態…",
+        "rebuildRequired": "在為新的圖庫位置重建索引之前，此操作無法使用。",
+        "progress": "即時進度顯示在掃描圖庫卡片中。",
+        "rebuildActive": "請先等待完整重建完成。",
+        "scanActive": "請先等待目前的掃描完成。",
+        "legacyMigration": "此操作會保留目前的縮圖路徑，不會移轉舊的鏡像衍生檔案。請改為執行「掃描圖庫」以將其移轉至資源鍵儲存空間。",
+        "idle": "需要更快速的純縮圖重新整理時可使用此操作。"
       },
       "dangerZone": {
-        "title": "危险区域",
-        "recommended": "推荐",
-        "rebuildTitle": "重建图库索引",
-        "rebuildDescription": "重置图库索引，复用可匹配的缓存媒体，并仅从当前图库根目录生成缺失的衍生资源。",
-        "currentGalleryRoot": "当前图库根目录",
-        "previousGalleryRoot": "上一个图库根目录"
+        "title": "危險區域",
+        "recommended": "建議",
+        "rebuildTitle": "重建圖庫索引",
+        "rebuildDescription": "重設圖庫索引，重複使用相符的快取媒體，並僅從目前的圖庫根目錄產生遺失的衍生檔案。",
+        "currentGalleryRoot": "目前的圖庫根目錄",
+        "previousGalleryRoot": "上一個圖庫根目錄"
       },
       "rebuildButton": {
-        "active": "正在重建...",
-        "idle": "重建图库索引"
+        "active": "正在重建…",
+        "idle": "重建圖庫索引"
       },
       "rebuildActionNote": {
-        "loading": "正在加载当前图库状态...",
-        "progress": "实时进度显示在扫描图库卡片中。",
-        "thumbnailActive": "请先等待缩略图重新生成完成。",
-        "scanActive": "请先等待当前扫描完成。",
-        "rebuildRequired": "由于图库位置已更改，建议执行此操作。",
-        "idle": "使用此操作可以重置索引，并复用上一个图库索引中仍可匹配的衍生资源。",
-        "legacyMigration": "此操作会保留当前缩略图路径，不会迁移旧的镜像衍生资源。请改为运行扫描以将其迁移到资源键存储。"
+        "loading": "正在載入目前的圖庫狀態…",
+        "progress": "即時進度顯示在掃描圖庫卡片中。",
+        "thumbnailActive": "請先等待縮圖重新產生完成。",
+        "scanActive": "請先等待目前的掃描完成。",
+        "rebuildRequired": "由於圖庫位置已變更，建議執行此操作。",
+        "idle": "使用此操作可以重設索引，並重複使用上一個圖庫索引中仍相符的衍生檔案。",
+        "legacyMigration": "此操作會保留目前的縮圖路徑，不會移轉舊的鏡像衍生檔案。請改為執行掃描以將其移轉至資源鍵儲存空間。"
       },
       "dialogs": {
-        "rebuildTitle": "要重建当前图库索引吗？",
-        "rebuildMessage": "此操作会清空文件夹、帖子、喜欢和扫描历史等已索引数据库表，然后重新扫描当前启用的图库根目录。若之前索引中的缩略图和预览仍与当前文件匹配，则会继续复用，并只生成缺失或已更改的衍生资源。图库中的原始文件不会被删除。",
-        "rebuildConfirm": "重建图库索引",
-        "rebuildLoading": "重建中...",
-        "thumbnailsTitle": "只重新生成缩略图？",
-        "thumbnailsMessage": "此操作会删除已生成的动态流和资料缩略图以及视频封面图，然后根据当前索引图库中每个项目的现有缩略图路径重新生成。预览图、喜欢、扫描历史和已索引图库记录都不会改变。图库中的原始文件不会被删除。",
-        "thumbnailsConfirm": "重新生成缩略图",
-        "thumbnailsLoading": "重新生成中..."
+        "rebuildTitle": "要重建目前的圖庫索引嗎？",
+        "rebuildMessage": "此操作會清空資料夾、貼文、按讚與掃描歷史等已索引資料庫表格，然後重新掃描目前啟用的圖庫根目錄。若之前索引中的縮圖與預覽仍與目前檔案相符，則會繼續重複使用，並只產生遺失或已變更的衍生檔案。圖庫中的原始檔案不會被刪除。",
+        "rebuildConfirm": "重建圖庫索引",
+        "rebuildLoading": "重建中…",
+        "thumbnailsTitle": "只重新產生縮圖？",
+        "thumbnailsMessage": "此操作會刪除已產生的動態消息、個人檔案縮圖與影片封面圖，然後根據目前索引圖庫中每個項目的現有縮圖路徑重新產生。預覽圖、按讚、掃描歷史與已索引圖庫記錄都不會改變。圖庫中的原始檔案不會被刪除。",
+        "thumbnailsConfirm": "重新產生縮圖",
+        "thumbnailsLoading": "重新產生中…"
       },
       "errors": {
-        "startScan": "无法启动图库扫描。",
-        "rebuild": "无法重建当前图库索引。",
-        "regenerate": "无法重新生成缩略图。"
+        "startScan": "無法啟動圖庫掃描。",
+        "rebuild": "無法重建目前的圖庫索引。",
+        "regenerate": "無法重新產生縮圖。"
       }
     },
     "notices": {
       "deletionRecovery": {
-        "eyebrow": "删除恢复警告",
-        "title": "{count} 个永久删除操作需要处理",
-        "description": "Foldergram 无法安全完成或回滚该操作。隔离文件和日志保持不变，服务器和图库仍可使用。",
-        "postLabel": "帖子 {postId}"
+        "eyebrow": "刪除復原警告",
+        "title": "{count} 個永久刪除操作需要處理",
+        "description": "Foldergram 無法安全完成或回復該操作。隔離檔案與記錄保持不變，伺服器與圖庫仍可使用。",
+        "postLabel": "貼文 {postId}"
       },
       "scanWarning": {
-        "eyebrow": "扫描警告",
-        "title": "扫描完成，发现 {count} 个结构警告",
-        "title_plural": "扫描完成，发现 {count} 个结构警告"
+        "eyebrow": "掃描警告",
+        "title": "掃描完成，發現 {count} 個結構警告",
+        "title_plural": "掃描完成，發現 {count} 個結構警告"
       },
       "scanError": {
-        "eyebrow": "扫描需要注意",
-        "title": "上一次扫描已完成，但包含错误",
-        "fullReportPrefix": "完整报告：",
-        "dismissAria": "关闭扫描警告",
-        "actionNote": "重新运行一次图库扫描，以重试失败的媒体并补齐缺失的缩略图或预览图。",
+        "eyebrow": "掃描需要注意",
+        "title": "上一次掃描已完成，但包含錯誤",
+        "fullReportPrefix": "完整報告：",
+        "dismissAria": "關閉掃描警告",
+        "actionNote": "重新執行一次圖庫掃描，以重試失敗的媒體並補齊遺失的縮圖或預覽圖。",
         "messages": {
-          "genericNoDetails": "上一次运行期间有部分媒体处理失败。请再次扫描图库，以重试遗漏的文件和衍生资源生成。",
-          "ffmpegMissing": "服务器环境缺少视频处理工具。请安装 FFmpeg，这样扫描才能读取视频元数据并生成视频衍生资源。",
-          "withReport": "上一次运行期间有部分媒体处理失败。请查看下面的示例错误和完整报告路径，然后再次扫描图库，以重试失败的媒体和衍生资源生成。",
-          "withSample": "上一次运行期间有部分媒体处理失败。请查看下面的示例错误，然后再次扫描图库，以重试遗漏的文件和衍生资源生成。"
+          "genericNoDetails": "上一次執行期間有部分媒體處理失敗。請再次掃描圖庫，以重試遺漏的檔案與衍生檔案產生。",
+          "ffmpegMissing": "伺服器環境缺少影片處理工具。請安裝 FFmpeg，這樣掃描才能讀取影片中繼資料並產生影片衍生檔案。",
+          "withReport": "上一次執行期間有部分媒體處理失敗。請檢視下方的範例錯誤與完整報告路徑，然後再次掃描圖庫，以重試失敗的媒體與衍生檔案產生。",
+          "withSample": "上一次執行期間有部分媒體處理失敗。請檢視下方的範例錯誤，然後再次掃描圖庫，以重試遺漏的檔案與衍生檔案產生。"
         },
-        "detailMore": "{line}（另有 {count} 条）"
+        "detailMore": "{line}（另有 {count} 則）"
       },
       "ignoredRootMedia": {
-        "dismissAria": "关闭图库根目录警告",
-        "messageOne": "图库根目录中有 {count} 个受支持文件被忽略。请把它移到图库根目录下的某个文件夹中，以创建应用文件夹。直接放在图库根目录中的文件会被忽略。",
-        "messageOther": "图库根目录中有 {count} 个受支持文件被忽略。请把它们移到图库根目录下的某个文件夹中，以创建应用文件夹。直接放在图库根目录中的文件会被忽略。"
+        "dismissAria": "關閉圖庫根目錄警告",
+        "messageOne": "圖庫根目錄中有 {count} 個支援的檔案被略過。請把它移至圖庫根目錄下的某個資料夾中，以建立應用程式資料夾。直接放在圖庫根目錄中的檔案會被略過。",
+        "messageOther": "圖庫根目錄中有 {count} 個支援的檔案被略過。請把它們移至圖庫根目錄下的某個資料夾中，以建立應用程式資料夾。直接放在圖庫根目錄中的檔案會被略過。"
       }
     },
     "access": {
       "section": {
-        "title": "管理员与访客访问",
-        "description": "使用管理员密码保护管理操作，并可选择为仅浏览会话单独提供访客密码。",
-        "locked": "管理员已锁定",
-        "open": "开放访问"
+        "title": "管理員與訪客存取權",
+        "description": "使用管理員密碼保護管理操作，並可選擇為僅瀏覽的工作階段另行提供訪客密碼。",
+        "locked": "管理員已鎖定",
+        "open": "開放存取"
       },
       "fields": {
-        "adminPassword": "管理员密码",
-        "confirmPassword": "确认密码",
-        "currentPassword": "当前密码",
-        "newPassword": "新密码",
-        "confirmNewPassword": "确认新密码",
-        "viewerPassword": "访客密码",
-        "confirmViewerPassword": "确认访客密码"
+        "adminPassword": "管理員密碼",
+        "confirmPassword": "確認密碼",
+        "currentPassword": "目前密碼",
+        "newPassword": "新密碼",
+        "confirmNewPassword": "確認新密碼",
+        "viewerPassword": "訪客密碼",
+        "confirmViewerPassword": "確認訪客密碼"
       },
       "placeholders": {
-        "minimumLength": "至少 {count} 个字符",
-        "repeatPassword": "再次输入密码",
-        "enterNewViewerPassword": "输入新的访客密码",
-        "repeatNewViewerPassword": "再次输入新的访客密码",
-        "repeatViewerPassword": "再次输入访客密码"
+        "minimumLength": "至少 {count} 個字元",
+        "repeatPassword": "再次輸入密碼",
+        "enterNewViewerPassword": "輸入新的訪客密碼",
+        "repeatNewViewerPassword": "再次輸入新的訪客密碼",
+        "repeatViewerPassword": "再次輸入訪客密碼"
       },
       "enable": {
-        "description": "管理员密码会以单向哈希方式保存，并通过签名会话 Cookie 解锁当前浏览器。",
-        "buttonLoading": "启用中...",
-        "buttonIdle": "启用管理员密码",
-        "success": "此 Foldergram 实例现已启用管理员密码。",
-        "error": "无法启用管理员密码。"
+        "description": "管理員密碼會以單向雜湊方式儲存，並透過簽署的工作階段 Cookie 解鎖目前瀏覽器。",
+        "buttonLoading": "啟用中…",
+        "buttonIdle": "啟用管理員密碼",
+        "success": "此 Foldergram 執行個體現已啟用管理員密碼。",
+        "error": "無法啟用管理員密碼。"
       },
       "change": {
-        "title": "更改管理员密码",
-        "description": "更新管理员密码并使旧会话失效。",
-        "showForm": "更改密码",
-        "hideForm": "隐藏表单",
-        "helper": "请至少使用 8 个字符。更改密码会使旧会话退出登录。",
-        "buttonLoading": "更新中...",
-        "buttonIdle": "更改管理员密码",
-        "missingCurrent": "请输入当前密码以继续更改。",
-        "success": "管理员密码已更新，现有会话已失效。",
-        "error": "无法更改管理员密码。"
+        "title": "變更管理員密碼",
+        "description": "更新管理員密碼並使舊的工作階段失效。",
+        "showForm": "變更密碼",
+        "hideForm": "隱藏表單",
+        "helper": "請至少使用 8 個字元。變更密碼會使舊的工作階段登出。",
+        "buttonLoading": "更新中…",
+        "buttonIdle": "變更管理員密碼",
+        "missingCurrent": "請輸入目前密碼以繼續變更。",
+        "success": "管理員密碼已更新，現有工作階段已失效。",
+        "error": "無法變更管理員密碼。"
       },
       "viewer": {
-        "title": "访客访问",
-        "description": "为访客会话提供仅浏览密码，或将图库开放为匿名公共浏览。",
+        "title": "訪客存取權",
+        "description": "為訪客工作階段提供僅瀏覽密碼，或將圖庫開放為匿名公開瀏覽。",
         "modes": {
-          "adminOnlyTitle": "仅管理员",
-          "adminOnlyDescription": "只有管理员密码可以解锁应用。",
-          "viewerPasswordTitle": "访客密码",
-          "viewerPasswordDescription": "允许使用单独的访客登录浏览，并使用共享喜欢功能，但不会显示管理员控制项。",
-          "publicTitle": "公开",
-          "publicDescription": "允许匿名浏览，并使用浏览器本地收藏，同时仍可从“更多”中使用管理员解锁。"
+          "adminOnlyTitle": "僅管理員",
+          "adminOnlyDescription": "只有管理員密碼可以解鎖應用程式。",
+          "viewerPasswordTitle": "訪客密碼",
+          "viewerPasswordDescription": "允許使用獨立的訪客登入瀏覽，並使用共享按讚功能，但不會顯示管理員控制項。",
+          "publicTitle": "公開",
+          "publicDescription": "允許匿名瀏覽，並使用瀏覽器本機收藏，同時仍可從「更多」中使用管理員解鎖。"
         },
         "status": {
-          "adminPasswordOff": "管理员密码已关闭",
-          "viewerPasswordOn": "访客密码已开启",
-          "publicViewerOn": "公开访客已开启",
-          "adminOnly": "仅管理员"
+          "adminPasswordOff": "管理員密碼已關閉",
+          "viewerPasswordOn": "訪客密碼已開啟",
+          "publicViewerOn": "公開訪客已開啟",
+          "adminOnly": "僅管理員"
         },
         "summary": {
-          "enableAdminFirst": "请先启用管理员密码",
-          "viewerPasswordEnabled": "访客密码访问已开启",
-          "publicEnabled": "公开访客访问已开启",
-          "off": "访客访问当前已关闭"
+          "enableAdminFirst": "請先啟用管理員密碼",
+          "viewerPasswordEnabled": "訪客密碼存取已開啟",
+          "publicEnabled": "公開訪客存取已開啟",
+          "off": "訪客存取目前已關閉"
         },
         "summaryCopy": {
-          "enableAdminFirst": "启用管理员密码后，访客访问设置才会可用。",
-          "viewerPasswordEnabled": "访客可以使用单独的访客密码登录、使用共享喜欢功能，并且在没有管理员控制项的情况下浏览。若要替换该密码，请在下方输入新密码。不需要当前访客密码。",
-          "publicEnabled": "任何能访问这个 Foldergram 的人都可以无需登录直接浏览。收藏仅保存在当前浏览器中，管理员仍可通过“更多”中的管理员密码提权。",
-          "off": "当前只有管理员密码可以解锁应用。如果你希望提供仅浏览登录，请在下方开启访客密码模式。"
+          "enableAdminFirst": "啟用管理員密碼後，訪客存取設定才會可用。",
+          "viewerPasswordEnabled": "訪客可以使用獨立的訪客密碼登入、使用共享按讚功能，並且在沒有管理員控制項的情況下瀏覽。若要更換該密碼，請在下方輸入新密碼。不需要目前的訪客密碼。",
+          "publicEnabled": "任何能連線至此 Foldergram 的人都可以無需登入直接瀏覽。收藏僅儲存在目前瀏覽器中，管理員仍可透過「更多」中的管理員密碼提權。",
+          "off": "目前只有管理員密碼可以解鎖應用程式。如果您希望提供僅瀏覽的登入，請在下方開啟訪客密碼模式。"
         },
         "helper": {
-          "viewerPasswordRotate": "在下方输入新的访客密码即可轮换，不需要当前访客密码。",
-          "viewerPasswordNew": "访客登录可以使用共享喜欢，但无法访问设置、回收站或任何破坏性操作。",
-          "public": "匿名访客可以立即浏览、使用浏览器本地收藏，并在需要时从“更多”中解锁管理员访问。",
-          "disableFromPassword": "保存后将关闭访客登录，并恢复为仅管理员访问。",
-          "disableFromPublic": "保存后将关闭公开浏览，并恢复为仅管理员访问。",
-          "off": "访客访问当前已关闭，因此只有管理员密码可以解锁应用。"
+          "viewerPasswordRotate": "在下方輸入新的訪客密碼即可更換，不需要目前的訪客密碼。",
+          "viewerPasswordNew": "訪客登入可以使用共享按讚，但無法存取設定、垃圾桶或任何具破壞性的操作。",
+          "public": "匿名訪客可以立即瀏覽、使用瀏覽器本機收藏，並在需要時從「更多」中解鎖管理員存取權。",
+          "disableFromPassword": "儲存後將關閉訪客登入，並恢復為僅管理員存取。",
+          "disableFromPublic": "儲存後將關閉公開瀏覽，並恢復為僅管理員存取。",
+          "off": "訪客存取目前已關閉，因此只有管理員密碼可以解鎖應用程式。"
         },
         "buttons": {
-          "updateViewerPassword": "更新访客密码",
-          "enableViewerAccess": "启用访客访问",
-          "savePublicAccess": "保存公开访问",
-          "enablePublicAccess": "启用公开访问",
-          "disableViewerAccess": "关闭访客访问",
-          "saveViewerAccess": "保存访客访问"
+          "updateViewerPassword": "更新訪客密碼",
+          "enableViewerAccess": "啟用訪客存取",
+          "savePublicAccess": "儲存公開存取",
+          "enablePublicAccess": "啟用公開存取",
+          "disableViewerAccess": "關閉訪客存取",
+          "saveViewerAccess": "儲存訪客存取"
         },
         "success": {
-          "password": "访客密码访问已启用，访客密码已保存。",
-          "public": "公开访客访问已启用。匿名访客现在可以使用浏览器本地收藏进行浏览。",
-          "off": "访客访问已关闭。现在只允许管理员登录。"
+          "password": "訪客密碼存取已啟用，訪客密碼已儲存。",
+          "public": "公開訪客存取已啟用。匿名訪客現在可以使用瀏覽器本機收藏進行瀏覽。",
+          "off": "訪客存取已關閉。現在只允許管理員登入。"
         },
-        "error": "无法更新访客访问。"
+        "error": "無法更新訪客存取。"
       },
       "danger": {
-        "title": "危险区域",
-        "disableTitle": "关闭管理员密码",
-        "disableDescription": "为这个 Foldergram 实例重新关闭管理员密码。",
-        "showForm": "关闭访问",
-        "hideForm": "隐藏表单",
-        "buttonLoading": "关闭中...",
-        "buttonIdle": "关闭管理员密码",
-        "signOut": "退出登录",
-        "initialPasswordConfigured": "请移除初始管理员密码环境变量或密钥文件配置并重启 Foldergram，然后才能关闭密码保护。",
-        "signOutError": "无法退出登录。",
-        "missingCurrent": "请输入当前密码以关闭保护。",
-        "success": "管理员密码已关闭。",
-        "error": "无法关闭管理员密码。"
+        "title": "危險區域",
+        "disableTitle": "關閉管理員密碼",
+        "disableDescription": "為此 Foldergram 執行個體重新關閉管理員密碼。",
+        "showForm": "關閉存取保護",
+        "hideForm": "隱藏表單",
+        "buttonLoading": "關閉中…",
+        "buttonIdle": "關閉管理員密碼",
+        "signOut": "登出",
+        "initialPasswordConfigured": "請移除初始管理員密碼環境變數或金鑰檔案設定並重新啟動 Foldergram，然後才能關閉密碼保護。",
+        "signOutError": "無法登出。",
+        "missingCurrent": "請輸入目前密碼以關閉保護。",
+        "success": "管理員密碼已關閉。",
+        "error": "無法關閉管理員密碼。"
       },
       "authProtection": {
-        "enabled": "当前浏览器会话已启用管理员保护。你可以使用下方控件轮换管理员密码、配置访客访问、退出登录，或再次关闭保护。",
-        "disabled": "当前保护已关闭。任何能在你的网络中访问此应用的人，在你启用管理员密码之前都可以完整浏览图库。"
+        "enabled": "目前瀏覽器工作階段已啟用管理員保護。您可以使用下方控制項更換管理員密碼、設定訪客存取權、登出，或再次關閉保護。",
+        "disabled": "目前保護已關閉。任何能在您的網路中存取此應用程式的人，在您啟用管理員密碼之前都可以完整瀏覽圖庫。"
       },
       "validation": {
-        "minLength": "密码至少需要 {count} 个字符。",
-        "empty": "密码不能为空。",
-        "mismatch": "两次输入的密码不一致。"
+        "minLength": "密碼至少需要 {count} 個字元。",
+        "empty": "密碼不能為空。",
+        "mismatch": "兩次輸入的密碼不一致。"
       }
     },
     "status": {
-      "never": "从未",
+      "never": "從未",
       "storage": {
         "available": "可用",
-        "unavailable": "不可用"
+        "unavailable": "無法使用"
       },
       "libraryStatus": {
-        "title": "图库状态",
-        "description": "当前存储与索引状态。",
-        "storage": "存储",
-        "folders": "文件夹",
-        "indexedPosts": "已索引帖子",
-        "indexedVideos": "已索引视频"
+        "title": "圖庫狀態",
+        "description": "目前的儲存空間與索引狀態。",
+        "storage": "儲存空間",
+        "folders": "資料夾",
+        "indexedPosts": "已索引貼文",
+        "indexedVideos": "已索引影片"
       },
       "lastScan": {
-        "title": "上次扫描",
-        "description": "应用记录的最近一次已完成运行。",
-        "status": "状态",
-        "finished": "完成时间",
-        "filesScanned": "已扫描文件",
-        "changes": "变更",
+        "title": "上次掃描",
+        "description": "應用程式記錄的最近一次已完成執行。",
+        "status": "狀態",
+        "finished": "完成時間",
+        "filesScanned": "已掃描檔案",
+        "changes": "變更",
         "statusValues": {
-          "none": "还没有已完成的扫描",
+          "none": "還沒有已完成的掃描",
           "completed": "已完成",
-          "completedWithErrors": "已完成但有错误",
-          "failed": "失败",
-          "running": "进行中"
+          "completedWithErrors": "已完成但有錯誤",
+          "failed": "失敗",
+          "running": "進行中"
         },
         "changeValues": {
           "new": "新增",
@@ -826,754 +826,754 @@
   },
   "home": {
     "sidebar": {
-      "ariaLabel": "文件夹推荐",
-      "suggestedFolders": "推荐文件夹",
-      "viewLikes": "查看赞过",
-      "viewFavorites": "查看收藏",
-      "openFolder": "打开",
-      "openSourceText": "Foldergram 是开源的。",
-      "viewOnGitHub": "在 GitHub 上查看"
+      "ariaLabel": "資料夾推薦",
+      "suggestedFolders": "推薦資料夾",
+      "viewLikes": "檢視已按讚",
+      "viewFavorites": "檢視收藏",
+      "openFolder": "開啟",
+      "openSourceText": "Foldergram 是開放原始碼專案。",
+      "viewOnGitHub": "在 GitHub 上檢視"
     },
     "rebuildNotice": {
-      "title": "图库位置已更改",
-      "description": "当前索引可能仍包含来自先前图库位置的文件夹和缓存媒体。请查看重建步骤，以重置索引、复用匹配的缩略图和预览，并只为当前图库生成缺失的衍生文件。",
-      "review": "查看重建",
-      "adminRequired": "需要管理员会话来重建图库。"
+      "title": "圖庫位置已變更",
+      "description": "目前索引可能仍包含來自先前圖庫位置的資料夾與快取媒體。請檢視重建步驟，以重設索引、重複使用相符的縮圖與預覽，並只為目前的圖庫產生遺失的衍生檔案。",
+      "review": "檢視重建",
+      "adminRequired": "需要管理員工作階段才能重建圖庫。"
     },
     "initialScan": {
-      "eyebrow": "正在进行启动扫描",
-      "title": "正在为你的图库建立索引",
-      "preparing": "正在准备扫描状态..."
+      "eyebrow": "正在進行啟動掃描",
+      "title": "正在為您的圖庫建立索引",
+      "preparing": "正在準備掃描狀態…"
     },
     "feed": {
-      "loadErrorTitle": "无法加载动态流",
-      "emptyTitle": "尚未索引任何帖子",
-      "emptyDescription": "在图库根目录下添加文件夹，下次扫描后动态流就会显示内容。",
-      "retryStory": "重试故事",
-      "indexedSummary": "{folders} 个文件夹中共 {posts} 个帖子、{videos} 个视频"
+      "loadErrorTitle": "無法載入動態消息",
+      "emptyTitle": "尚未索引任何貼文",
+      "emptyDescription": "在圖庫根目錄下新增資料夾，下次掃描後動態消息就會顯示內容。",
+      "retryStory": "重試故事",
+      "indexedSummary": "{folders} 個資料夾中共 {posts} 則貼文、{videos} 部影片"
     },
     "setup": {
-      "eyebrowGalleryRoot": "图库根目录",
-      "eyebrowGetStarted": "开始使用",
-      "titleIgnored": "图库根目录中的文件被忽略",
-      "titleEmpty": "尚未找到文件夹",
-      "descriptionIgnoredOne": "图库根目录中有 {count} 个受支持的文件被忽略。请将其移动到图库根目录内的文件夹（例如 example-album）中以创建应用文件夹。直接放在图库根目录中的文件会被忽略。",
-      "descriptionIgnoredOther": "图库根目录中有 {count} 个受支持的文件被忽略。请将它们移动到图库根目录内的文件夹（例如 example-album）中以创建应用文件夹。直接放在图库根目录中的文件会被忽略。",
-      "descriptionEmpty": "在图库根目录内创建一个文件夹（例如 example-album），并在其中放入照片或视频，即可创建你的第一个应用文件夹。直接放在图库根目录中的文件会被忽略。",
-      "scanning": "正在扫描图库...",
-      "runScan": "扫描图库",
-      "noteRebuild": "由于图库位置已更改，请先重建图库索引。",
-      "noteAdmin": "需要管理员会话运行下一次扫描，新文件夹或移动的媒体才会显示在这里。",
-      "noteScanning": "正在扫描图库，完成后会刷新首页动态流。",
-      "noteIdle": "添加文件夹或移动文件后请运行扫描，以便图库为它们建立索引。",
-      "scanError": "无法开始扫描图库。"
+      "eyebrowGalleryRoot": "圖庫根目錄",
+      "eyebrowGetStarted": "開始使用",
+      "titleIgnored": "圖庫根目錄中的檔案被略過",
+      "titleEmpty": "尚未找到資料夾",
+      "descriptionIgnoredOne": "圖庫根目錄中有 {count} 個支援的檔案被略過。請將其移動至圖庫根目錄內的資料夾（例如 example-album）中以建立應用程式資料夾。直接放在圖庫根目錄中的檔案會被略過。",
+      "descriptionIgnoredOther": "圖庫根目錄中有 {count} 個支援的檔案被略過。請將它們移動至圖庫根目錄內的資料夾（例如 example-album）中以建立應用程式資料夾。直接放在圖庫根目錄中的檔案會被略過。",
+      "descriptionEmpty": "在圖庫根目錄內建立一個資料夾（例如 example-album），並在其中放入相片或影片，即可建立您的第一個應用程式資料夾。直接放在圖庫根目錄中的檔案會被略過。",
+      "scanning": "正在掃描圖庫…",
+      "runScan": "掃描圖庫",
+      "noteRebuild": "由於圖庫位置已變更，請先重建圖庫索引。",
+      "noteAdmin": "需要管理員工作階段執行下一次掃描，新資料夾或移動的媒體才會顯示在這裡。",
+      "noteScanning": "正在掃描圖庫，完成後會重新整理首頁動態消息。",
+      "noteIdle": "新增資料夾或移動檔案後請執行掃描，以便圖庫為它們建立索引。",
+      "scanError": "無法開始掃描圖庫。"
     }
   },
   "likes": {
     "labels": {
-      "sharedCollection": "赞过",
+      "sharedCollection": "已按讚",
       "localCollection": "收藏",
-      "sharedSection": "已赞帖子",
-      "localSection": "收藏帖子"
+      "sharedSection": "已按讚的貼文",
+      "localSection": "已收藏的貼文"
     },
     "view": {
-      "rebuilding": "正在重建图库索引。刷新后的图库加载完成后，{label} 会重新出现。",
-      "sectionsAria": "{label} 分区"
+      "rebuilding": "正在重建圖庫索引。重新整理後的圖庫載入完成後，{label} 會重新出現。",
+      "sectionsAria": "{label} 分區"
     },
     "states": {
-      "sharedEmptyTitle": "还没有赞过的帖子",
-      "localEmptyTitle": "还没有收藏内容",
-      "sharedEmptyDescription": "点按任意帖子下方的心形，它就会出现在这里。",
-      "localEmptyDescription": "点按任意帖子下方的心形，它就会出现在此浏览器中的这里。",
-      "sharedLoadingLabel": "正在加载赞过内容...",
-      "localLoadingLabel": "正在加载收藏...",
-      "sharedErrorTitle": "无法加载赞过内容",
-      "localErrorTitle": "无法加载收藏"
+      "sharedEmptyTitle": "還沒有按讚的貼文",
+      "localEmptyTitle": "還沒有收藏內容",
+      "sharedEmptyDescription": "點按任意貼文下方的愛心，它就會出現在這裡。",
+      "localEmptyDescription": "點按任意貼文下方的愛心，它就會出現在此瀏覽器中的這裡。",
+      "sharedLoadingLabel": "正在載入按讚內容…",
+      "localLoadingLabel": "正在載入收藏…",
+      "sharedErrorTitle": "無法載入按讚內容",
+      "localErrorTitle": "無法載入收藏"
     },
     "actions": {
-      "likePost": "点赞帖子",
-      "unlikePost": "取消点赞",
-      "favoritePost": "收藏帖子",
-      "removeFavoriteFromPost": "取消收藏帖子"
+      "likePost": "按讚貼文",
+      "unlikePost": "取消按讚",
+      "favoritePost": "收藏貼文",
+      "removeFavoriteFromPost": "取消收藏貼文"
     },
     "errors": {
-      "loadShared": "无法加载赞过内容",
-      "loadLocal": "无法加载收藏",
-      "updateShared": "无法更新赞过内容",
-      "updateLocal": "无法更新收藏"
+      "loadShared": "無法載入按讚內容",
+      "loadLocal": "無法載入收藏",
+      "updateShared": "無法更新按讚內容",
+      "updateLocal": "無法更新收藏"
     }
   },
   "moments": {
     "rails": {
       "moments": {
-        "title": "时刻",
-        "description": "根据图库中真实拍摄日期整理出的回忆胶囊。",
-        "singularLabel": "时刻"
+        "title": "時刻",
+        "description": "根據圖庫中真實拍攝日期整理出的回憶膠囊。",
+        "singularLabel": "時刻"
       },
       "highlights": {
         "title": "故事",
-        "description": "当拍摄日期稀少或是合成日期时，从图库中整理出的故事风格合集。",
+        "description": "當拍攝日期稀少或是合成日期時，從圖庫中整理出的故事風格合集。",
         "singularLabel": "故事"
       }
     },
     "capsules": {
       "onThisDay": {
-        "title": "历史上的今天",
+        "title": "歷史上的今天",
         "subtitle": "{date} 在往年此日"
       },
       "thisWeekPreviousYears": {
-        "title": "本周回顾",
-        "subtitle": "{range} 的往年回顾"
+        "title": "本週回顧",
+        "subtitle": "{range} 的往年回顧"
       },
       "fromLastYear": {
-        "title": "去年此时",
-        "subtitle": "重温 {monthYear}"
+        "title": "去年此時",
+        "subtitle": "重溫 {monthYear}"
       },
       "highlightRecentBatches": {
         "title": "近期批次",
-        "subtitle": "将最近几次拍摄合并为一个合集",
-        "dateContextOne": "{count} 个批次",
-        "dateContextOther": "{count} 个批次"
+        "subtitle": "將最近幾次拍攝合併為一個合集",
+        "dateContextOne": "{count} 個批次",
+        "dateContextOther": "{count} 個批次"
       },
       "highlightForgottenFavorites": {
-        "title": "被遗忘的最爱",
-        "subtitle": "值得再看一眼的旧赞帖子",
-        "dateContext": "已点赞且早于 6 个月"
+        "title": "被遺忘的最愛",
+        "subtitle": "值得再看一眼的舊讚貼文",
+        "dateContext": "已按讚且早於 6 個月"
       },
       "highlightDeepCuts": {
-        "title": "旧藏精选",
-        "subtitle": "从档案中重新浮现的旧帖子",
-        "dateContext": "早于 6 个月"
+        "title": "舊藏精選",
+        "subtitle": "從封存中重新浮現的舊貼文",
+        "dateContext": "早於 6 個月"
       },
       "highlightLuckyDip": {
-        "title": "随机惊喜",
-        "subtitle": "来自整个图库的轻松混合",
-        "dateContext": "今天内保持稳定"
+        "title": "隨機驚喜",
+        "subtitle": "來自整個圖庫的輕鬆混合",
+        "dateContext": "今天內保持穩定"
       }
     },
     "view": {
-      "rebuilding": "正在重建图库索引。刷新后的首页故事栏准备好后，此视图会重新填充。",
-      "loading": "正在加载{label}...",
-      "loadError": "无法加载{label}",
-      "emptyTitle": "这个{label}是空的",
-      "emptyDescription": "请从首页尝试另一个{label}。",
-      "postCount": "{count} 个帖子"
+      "rebuilding": "正在重建圖庫索引。重新整理後的首頁故事欄準備好後，此檢視會重新填入。",
+      "loading": "正在載入{label}…",
+      "loadError": "無法載入{label}",
+      "emptyTitle": "這個{label}是空的",
+      "emptyDescription": "請從首頁嘗試另一個{label}。",
+      "postCount": "{count} 則貼文"
     }
   },
   "folder": {
     "shared": {
-      "topLevelSourceFolder": "顶层源文件夹"
+      "topLevelSourceFolder": "頂層來源資料夾"
     },
     "header": {
-      "openStories": "打开文件夹 stories",
-      "openAvatar": "打开文件夹头像",
-      "editButton": "编辑应用文件夹",
-      "shareButton": "共享文件夹",
-      "posts": "{count} 个帖子",
-      "reels": "{count} 条短片",
+      "openStories": "開啟資料夾限時動態",
+      "openAvatar": "開啟資料夾頭像",
+      "editButton": "編輯應用程式資料夾",
+      "shareButton": "共享資料夾",
+      "posts": "{count} 則貼文",
+      "reels": "{count} 部短影音",
       "updated": "{date} 已更新",
-      "libraryPath": "图库路径",
-      "expandDescription": "展开描述",
-      "collapseDescription": "收起描述",
+      "libraryPath": "圖庫路徑",
+      "expandDescription": "展開描述",
+      "collapseDescription": "收合描述",
       "errors": {
-        "updateProfile": "更新资料失败"
+        "updateProfile": "更新資料失敗"
       }
     },
     "profileModal": {
-      "title": "编辑应用文件夹",
-      "namePlaceholder": "文件夹显示名称",
-      "descriptionPlaceholder": "为此文件夹添加描述...",
+      "title": "編輯應用程式資料夾",
+      "namePlaceholder": "資料夾顯示名稱",
+      "descriptionPlaceholder": "為此資料夾新增描述…",
       "errors": {
-        "nameRequired": "名称为必填项。"
+        "nameRequired": "名稱為必填項目。"
       }
     },
     "shareModal": {
-      "title": "共享文件夹",
-      "publicUrl": "公开文件夹 URL",
-      "accessSummaryTitle": "当前访问方式",
-      "accessSummaryBoth": "有效共享链接：{count}。密码访问：已启用。",
-      "accessSummaryLinks": "有效共享链接：{count}。密码访问：已关闭。",
-      "accessSummaryPassword": "有效共享链接：0。密码访问：已启用。",
-      "accessSummaryNone": "有效共享链接：0。密码访问：已关闭。",
-      "independentMethods": "共享链接和密码访问彼此独立。你可以启用其中一种或同时启用两种。",
-      "linkSection": "共享链接",
-      "linkDescription": "任何拥有有效链接的人无需密码即可打开此文件夹。每个链接会独立过期，也可单独撤销。",
-      "activeLinks": "{count} 个有效",
-      "expiration": "共享链接过期时间",
-      "customExpiration": "自定义过期时间",
-      "createLink": "创建链接",
-      "creating": "正在创建...",
-      "createdLink": "现在复制此链接",
-      "revoke": "撤销",
-      "noLinks": "还没有共享链接。",
-      "passwordSection": "密码访问",
-      "passwordDescription": "任何拥有文件夹地址和密码的人都可以打开它。这不会为共享链接添加密码保护。",
-      "passwordEnabled": "已启用",
-      "passwordOff": "已关闭",
-      "passwordLabel": "密码",
-      "passwordPlaceholder": "至少 8 个字符",
-      "setPassword": "设置密码",
-      "changePassword": "更改密码",
-      "removePassword": "移除密码",
-      "copyPasswordUrl": "复制文件夹地址",
-      "passwordSharingHint": "请分别发送文件夹地址和密码。",
-      "neverExpires": "永不过期",
-      "expiresAt": "{date} 过期",
-      "linkMeta": "令牌前缀 {prefix}。创建于 {date}。",
+      "title": "共享資料夾",
+      "publicUrl": "公開資料夾網址",
+      "accessSummaryTitle": "目前的存取方式",
+      "accessSummaryBoth": "有效共享連結：{count}。密碼存取：已啟用。",
+      "accessSummaryLinks": "有效共享連結：{count}。密碼存取：已關閉。",
+      "accessSummaryPassword": "有效共享連結：0。密碼存取：已啟用。",
+      "accessSummaryNone": "有效共享連結：0。密碼存取：已關閉。",
+      "independentMethods": "共享連結與密碼存取彼此獨立。您可以啟用其中一種或同時啟用兩種。",
+      "linkSection": "共享連結",
+      "linkDescription": "任何擁有有效連結的人無需密碼即可開啟此資料夾。每個連結會獨立過期，也可單獨撤銷。",
+      "activeLinks": "{count} 個有效",
+      "expiration": "共享連結過期時間",
+      "customExpiration": "自訂過期時間",
+      "createLink": "建立連結",
+      "creating": "正在建立…",
+      "createdLink": "立即複製此連結",
+      "revoke": "撤銷",
+      "noLinks": "還沒有共享連結。",
+      "passwordSection": "密碼存取",
+      "passwordDescription": "任何擁有資料夾網址與密碼的人都可以開啟它。這不會為共享連結新增密碼保護。",
+      "passwordEnabled": "已啟用",
+      "passwordOff": "已關閉",
+      "passwordLabel": "密碼",
+      "passwordPlaceholder": "至少 8 個字元",
+      "setPassword": "設定密碼",
+      "changePassword": "變更密碼",
+      "removePassword": "移除密碼",
+      "copyPasswordUrl": "複製資料夾網址",
+      "passwordSharingHint": "請分別傳送資料夾網址與密碼。",
+      "neverExpires": "永不過期",
+      "expiresAt": "{date} 過期",
+      "linkMeta": "權杖前綴 {prefix}。建立於 {date}。",
       "presets": {
-        "oneHour": "1 小时",
-        "day": "24 小时",
+        "oneHour": "1 小時",
+        "day": "24 小時",
         "week": "7 天",
-        "custom": "自定义",
-        "unlimited": "不过期"
+        "custom": "自訂",
+        "unlimited": "不過期"
       },
       "status": {
         "active": "有效",
-        "expired": "已过期",
-        "revoked": "已撤销"
+        "expired": "已過期",
+        "revoked": "已撤銷"
       },
       "notices": {
-        "linkCreated": "共享链接已创建。在过期或撤销之前，该链接无需密码即可打开。",
-        "linkRevoked": "共享链接已撤销。",
-        "linkRevokedWithPassword": "共享链接已撤销。密码访问仍然启用。",
-        "passwordEnabled": "密码访问已启用。",
-        "passwordEnabledWithLinks": "密码访问已启用。现有共享链接仍无需密码即可使用。",
-        "passwordRemoved": "密码访问已移除。",
-        "passwordRemovedWithLinks": "密码访问已移除。有效共享链接仍可使用。"
+        "linkCreated": "共享連結已建立。在過期或撤銷之前，該連結無需密碼即可開啟。",
+        "linkRevoked": "共享連結已撤銷。",
+        "linkRevokedWithPassword": "共享連結已撤銷。密碼存取仍然啟用。",
+        "passwordEnabled": "密碼存取已啟用。",
+        "passwordEnabledWithLinks": "密碼存取已啟用。現有共享連結仍無需密碼即可使用。",
+        "passwordRemoved": "密碼存取已移除。",
+        "passwordRemovedWithLinks": "密碼存取已移除。有效共享連結仍可使用。"
       },
       "errors": {
-        "createLink": "无法创建共享链接。",
-        "savePassword": "无法保存文件夹密码。",
-        "revokeLink": "无法撤销共享链接。",
-        "removePassword": "无法移除密码访问。"
+        "createLink": "無法建立共享連結。",
+        "savePassword": "無法儲存資料夾密碼。",
+        "revokeLink": "無法撤銷共享連結。",
+        "removePassword": "無法移除密碼存取。"
       }
     },
     "tabs": {
-      "posts": "帖子",
-      "reels": "短片",
-      "sections": "文件夹分区"
+      "posts": "貼文",
+      "reels": "短影音",
+      "sections": "資料夾分區"
     },
     "view": {
-      "rebuilding": "正在重建图库索引。扫描到此文件夹后，其内容将重新显示。",
-      "loadErrorTitle": "无法加载文件夹",
-      "retryStories": "重试故事",
-      "emptyReelsTitle": "此文件夹中没有短片",
-      "emptyPostsTitle": "此文件夹中没有帖子",
-      "emptyReelsDescription": "将受支持的视频放入此文件夹并重新扫描，即可在短片标签页中看到它们。",
-      "emptyPostsDescription": "将受支持的照片或视频放入此文件夹并重新扫描，即可在这里看到它们。",
-      "noDirectPostsTitle": "此应用文件夹中没有直接帖子",
-      "noDirectPostsDescription": "此源文件夹中已没有直接的照片或视频。请浏览图库继续。"
+      "rebuilding": "正在重建圖庫索引。掃描到此資料夾後，其內容將重新顯示。",
+      "loadErrorTitle": "無法載入資料夾",
+      "retryStories": "重試故事",
+      "emptyReelsTitle": "此資料夾中沒有短影音",
+      "emptyPostsTitle": "此資料夾中沒有貼文",
+      "emptyReelsDescription": "將支援的影片放入此資料夾並重新掃描，即可在短影音分頁中看到它們。",
+      "emptyPostsDescription": "將支援的相片或影片放入此資料夾並重新掃描，即可在這裡看到它們。",
+      "noDirectPostsTitle": "此應用程式資料夾中沒有直接貼文",
+      "noDirectPostsDescription": "此來源資料夾中已沒有直接的相片或影片。請瀏覽圖庫繼續。"
     }
   },
   "share": {
-    "loadingEyebrow": "文件夹共享",
-    "loadingTitle": "正在打开共享文件夹",
-    "passwordEyebrow": "文件夹共享",
-    "passwordTitle": "输入文件夹密码",
-    "passwordDescription": "输入可重复使用的文件夹密码以继续。",
-    "passwordFallbackDescription": "此共享链接已不可用。如果你知道文件夹密码，仍可访问此文件夹。",
-    "passwordLabel": "密码",
-    "unlocking": "正在解锁...",
-    "unlock": "解锁文件夹",
-    "expiredTitle": "此共享链接不可用",
-    "expiredDescription": "此链接可能已过期、已撤销或缺少令牌。",
-    "errorTitle": "无法打开文件夹共享",
-    "errorDescription": "无法加载此文件夹共享。",
-    "backToFolder": "返回共享文件夹",
-    "postErrorTitle": "无法加载共享帖子",
-    "emptyTitle": "此共享文件夹中没有帖子",
-    "emptyDescription": "此文件夹共享有效，但目前没有可见的帖子。",
-    "fallbackTitle": "共享文件夹"
+    "loadingEyebrow": "資料夾共享",
+    "loadingTitle": "正在開啟共享資料夾",
+    "passwordEyebrow": "資料夾共享",
+    "passwordTitle": "輸入資料夾密碼",
+    "passwordDescription": "輸入可重複使用的資料夾密碼以繼續。",
+    "passwordFallbackDescription": "此共享連結已無法使用。如果您知道資料夾密碼，仍可存取此資料夾。",
+    "passwordLabel": "密碼",
+    "unlocking": "正在解鎖…",
+    "unlock": "解鎖資料夾",
+    "expiredTitle": "此共享連結無法使用",
+    "expiredDescription": "此連結可能已過期、已撤銷或缺少權杖。",
+    "errorTitle": "無法開啟資料夾共享",
+    "errorDescription": "無法載入此資料夾共享。",
+    "backToFolder": "返回共享資料夾",
+    "postErrorTitle": "無法載入共享貼文",
+    "emptyTitle": "此共享資料夾中沒有貼文",
+    "emptyDescription": "此資料夾共享有效，但目前沒有可見的貼文。",
+    "fallbackTitle": "共享資料夾"
   },
   "reels": {
     "view": {
-      "libraryUnavailableTitle": "图库存储不可用",
-      "loadErrorTitle": "无法加载短片",
-      "loadingTitle": "正在加载短片",
-      "loadingDescription": "正在从已索引的图库中整理仅包含视频的队列。",
-      "emptyTitle": "暂无可用短片",
-      "emptyDescription": "将已索引的视频添加到图库后，它们会在下一次扫描后出现在这里。",
-      "navigationAria": "短片导航",
-      "previous": "上一条短片",
-      "next": "下一条短片",
-      "feedAria": "短片动态流",
-      "loadingMore": "正在加载更多短片..."
+      "libraryUnavailableTitle": "圖庫儲存空間無法使用",
+      "loadErrorTitle": "無法載入短影音",
+      "loadingTitle": "正在載入短影音",
+      "loadingDescription": "正在從已索引的圖庫中整理僅包含影片的佇列。",
+      "emptyTitle": "尚無可用的短影音",
+      "emptyDescription": "將已索引的影片新增至圖庫後，它們會在下一次掃描後出現在這裡。",
+      "navigationAria": "短影音導覽",
+      "previous": "上一部短影音",
+      "next": "下一部短影音",
+      "feedAria": "短影音動態",
+      "loadingMore": "正在載入更多短影音…"
     },
     "rail": {
-      "hideDetails": "隐藏短片详情",
-      "showDetails": "显示短片详情",
-      "downloadOriginal": "下载原始文件",
-      "openFolder": "打开文件夹"
+      "hideDetails": "隱藏短影音詳情",
+      "showDetails": "顯示短影音詳情",
+      "downloadOriginal": "下載原始檔案",
+      "openFolder": "開啟資料夾"
     },
     "info": {
-      "ariaLabel": "短片详情",
-      "eyebrow": "短片详情",
-      "hideDetails": "隐藏短片详情",
-      "openFolder": "打开文件夹",
-      "topLevelSourceFolder": "顶级源文件夹",
-      "unavailable": "不可用",
-      "video": "视频",
-      "loadError": "无法加载短片详情。",
-      "resolution": "分辨率",
-      "length": "时长",
+      "ariaLabel": "短影音詳情",
+      "eyebrow": "短影音詳情",
+      "hideDetails": "隱藏短影音詳情",
+      "openFolder": "開啟資料夾",
+      "topLevelSourceFolder": "頂層來源資料夾",
+      "unavailable": "無法使用",
+      "video": "影片",
+      "loadError": "無法載入短影音詳情。",
+      "resolution": "解析度",
+      "length": "長度",
       "size": "大小",
       "format": "格式",
-      "loading": "正在加载短片详情...",
-      "folderPath": "文件夹路径",
-      "mimeType": "MIME 类型"
+      "loading": "正在載入短影音詳情…",
+      "folderPath": "資料夾路徑",
+      "mimeType": "MIME 類型"
     }
   },
   "post": {
     "carousel": {
-      "label": "包含 {count} 项的轮播帖子",
+      "label": "包含 {count} 項的輪播貼文",
       "position": "{current} / {count}",
-      "previousItem": "上一个轮播项目",
-      "nextItem": "下一个轮播项目",
-      "open": "打开包含 {count} 项的轮播帖子"
+      "previousItem": "上一個輪播項目",
+      "nextItem": "下一個輪播項目",
+      "open": "開啟包含 {count} 項的輪播貼文"
     },
     "captionModal": {
-      "title": "编辑说明",
-      "captionLabel": "说明",
-      "placeholder": "写点说明...",
-      "resetToFilename": "重置为文件名",
+      "title": "編輯說明",
+      "captionLabel": "說明",
+      "placeholder": "寫點說明…",
+      "resetToFilename": "重設為檔名",
       "errors": {
-        "update": "无法更新说明"
+        "update": "無法更新說明"
       }
     },
     "viewer": {
-      "close": "关闭帖子",
-      "previous": "上一条帖子",
-      "next": "下一条帖子",
-      "showDetails": "显示帖子详情",
-      "hideDetails": "隐藏帖子详情",
-      "togglePlayback": "切换播放",
-      "toggleSound": "切换声音",
-      "toggleFullscreen": "切换全屏",
-      "switchToPreviewQuality": "切换到预览画质",
-      "switchToHdOriginal": "切换到高清原片",
-      "previewQuality": "预览画质",
-      "hdOriginal": "高清原片",
-      "openFolder": "打开文件夹",
-      "editCaption": "编辑说明",
-      "folderPath": "文件夹路径",
+      "close": "關閉貼文",
+      "previous": "上一則貼文",
+      "next": "下一則貼文",
+      "showDetails": "顯示貼文詳情",
+      "hideDetails": "隱藏貼文詳情",
+      "togglePlayback": "切換播放",
+      "toggleSound": "切換聲音",
+      "toggleFullscreen": "切換全螢幕",
+      "switchToPreviewQuality": "切換至預覽畫質",
+      "switchToHdOriginal": "切換至高畫質原片",
+      "previewQuality": "預覽畫質",
+      "hdOriginal": "高畫質原片",
+      "openFolder": "開啟資料夾",
+      "editCaption": "編輯說明",
+      "folderPath": "資料夾路徑",
       "stats": {
         "dimensions": "尺寸",
-        "type": "类型",
-        "duration": "时长",
+        "type": "類型",
+        "duration": "長度",
         "size": "大小",
-        "place": "地点"
+        "place": "地點"
       },
       "metadata": {
         "location": "位置",
-        "camera": "相机",
-        "lens": "镜头",
+        "camera": "相機",
+        "lens": "鏡頭",
         "aperture": "光圈",
-        "shutter": "快门",
+        "shutter": "快門",
         "iso": "ISO",
         "focalLength": "焦距"
       },
-      "videoType": "视频（{mimeType}）",
-      "setAsCover": "设为文件夹封面",
-      "downloadOriginalFile": "下载原始文件",
-      "openOriginalFile": "打开原始文件",
-      "deletePost": "删除帖子",
-      "setCoverError": "无法设置封面"
+      "videoType": "影片（{mimeType}）",
+      "setAsCover": "設為資料夾封面",
+      "downloadOriginalFile": "下載原始檔案",
+      "openOriginalFile": "開啟原始檔案",
+      "deletePost": "刪除貼文",
+      "setCoverError": "無法設定封面"
     },
     "feedCard": {
-      "openStories": "打开 {name} 的动态",
-      "openFolderAvatar": "打开 {name}",
-      "openReel": "打开短片",
-      "openPost": "打开帖子",
-      "moreOptions": "更多选项",
+      "openStories": "開啟 {name} 的動態",
+      "openFolderAvatar": "開啟 {name}",
+      "openReel": "開啟短影音",
+      "openPost": "開啟貼文",
+      "moreOptions": "更多選項",
       "delete": {
-        "title": "删除这条帖子？",
-        "messagePermanent": "这会从应用中永久删除这条帖子，并从磁盘移除原始媒体文件。",
-        "messageTrash": "这会从应用中删除这条帖子并将其移入回收站。除非你选择永久删除，否则原始文件仍会保留在磁盘上。",
-        "confirmPermanent": "永久删除",
-        "confirm": "删除",
-        "deleteOriginalLabel": "同时从磁盘永久删除原始文件",
-        "deleteOriginalDescription": "保持未勾选可将帖子移入回收站，同时保留磁盘上的源文件。",
-        "deleteOriginalWarning": "这会从磁盘永久删除原始文件、缩略图和预览图。此操作无法撤销。"
+        "title": "刪除這則貼文？",
+        "messagePermanent": "這會從應用程式中永久刪除這則貼文，並從磁碟移除原始媒體檔案。",
+        "messageTrash": "這會從應用程式中刪除這則貼文並將其移至垃圾桶。除非您選擇永久刪除，否則原始檔案仍會保留在磁碟上。",
+        "confirmPermanent": "永久刪除",
+        "confirm": "刪除",
+        "deleteOriginalLabel": "同時從磁碟永久刪除原始檔案",
+        "deleteOriginalDescription": "保持未勾選可將貼文移至垃圾桶，同時保留磁碟上的來源檔案。",
+        "deleteOriginalWarning": "這會從磁碟永久刪除原始檔案、縮圖與預覽圖。此操作無法復原。"
       }
     },
     "view": {
-      "loadErrorTitle": "无法加载帖子",
-      "loading": "正在加载帖子...",
-      "deleteError": "无法删除帖子"
+      "loadErrorTitle": "無法載入貼文",
+      "loading": "正在載入貼文…",
+      "deleteError": "無法刪除貼文"
     }
   },
   "collections": {
     "shared": {
-      "defaultName": "全部帖子",
-      "postCountOne": "{count} 篇帖子",
-      "postCountOther": "{count} 篇帖子"
+      "defaultName": "所有貼文",
+      "postCountOne": "{count} 則貼文",
+      "postCountOther": "{count} 則貼文"
     },
     "bookmark": {
-      "dialogLabel": "合集",
-      "title": "合集",
-      "createCollection": "创建合集",
-      "namePlaceholder": "合集名称",
-      "empty": "还没有合集",
-      "savePost": "收藏帖子",
-      "removeSavedPost": "取消收藏帖子",
+      "dialogLabel": "收藏集",
+      "title": "收藏集",
+      "createCollection": "建立收藏集",
+      "namePlaceholder": "收藏集名稱",
+      "empty": "還沒有收藏集",
+      "savePost": "收藏貼文",
+      "removeSavedPost": "取消收藏貼文",
       "errors": {
-        "loadCollections": "无法加载合集"
+        "loadCollections": "無法載入收藏集"
       }
     },
     "list": {
-      "libraryUnavailableTitle": "图库存储不可用",
-      "loadErrorTitle": "无法加载合集",
-      "loading": "正在加载合集...",
-      "emptyTitle": "还没有合集",
-      "emptyDescription": "已保存的帖子会显示在“全部帖子”中。"
+      "libraryUnavailableTitle": "圖庫儲存空間無法使用",
+      "loadErrorTitle": "無法載入收藏集",
+      "loading": "正在載入收藏集…",
+      "emptyTitle": "還沒有收藏集",
+      "emptyDescription": "已儲存的貼文會顯示在「所有貼文」中。"
     },
     "detail": {
-      "fallbackTitle": "合集",
-      "libraryUnavailableTitle": "图库存储不可用",
-      "loadErrorTitle": "无法加载合集",
-      "back": "合集",
-      "options": "合集选项",
-      "actionsLabel": "合集操作",
-      "emptyTitle": "{name}为空",
-      "emptyDescriptionDefault": "在任意帖子下方使用收藏操作即可把它保存到这里。",
-      "emptyDescriptionCustom": "分配到此合集的已收藏帖子会显示在这里。",
-      "loading": "正在加载合集...",
+      "fallbackTitle": "收藏集",
+      "libraryUnavailableTitle": "圖庫儲存空間無法使用",
+      "loadErrorTitle": "無法載入收藏集",
+      "back": "收藏集",
+      "options": "收藏集選項",
+      "actionsLabel": "收藏集操作",
+      "emptyTitle": "{name}是空的",
+      "emptyDescriptionDefault": "在任意貼文下方使用收藏操作即可將它儲存在這裡。",
+      "emptyDescriptionCustom": "指派至此收藏集的已收藏貼文會顯示在這裡。",
+      "loading": "正在載入收藏集…",
       "menu": {
-        "delete": "删除合集",
-        "edit": "编辑合集",
+        "delete": "刪除收藏集",
+        "edit": "編輯收藏集",
         "cancel": "取消"
       },
       "edit": {
-        "title": "编辑合集",
-        "saving": "保存中...",
+        "title": "編輯收藏集",
+        "saving": "儲存中…",
         "done": "完成",
-        "required": "合集名称为必填项。",
-        "createError": "无法创建合集",
-        "updateError": "无法更新合集"
+        "required": "收藏集名稱為必填項目。",
+        "createError": "無法建立收藏集",
+        "updateError": "無法更新收藏集"
       },
       "delete": {
-        "title": "删除此合集？",
-        "message": "删除此合集后，照片和视频仍会保留为已保存状态。",
-        "deleting": "删除中...",
-        "confirm": "删除",
+        "title": "刪除此收藏集？",
+        "message": "刪除此收藏集後，相片與影片仍會保留為已儲存狀態。",
+        "deleting": "刪除中…",
+        "confirm": "刪除",
         "cancel": "取消",
-        "error": "无法删除合集"
+        "error": "無法刪除收藏集"
       }
     }
   },
   "placesPage": {
-    "eyebrow": "地点",
-    "title": "全部地点",
-    "description": "浏览根据离线位置数据分组的帖子。",
+    "eyebrow": "地點",
+    "title": "所有地點",
+    "description": "瀏覽根據離線位置資料分組的貼文。",
     "stats": {
-      "places": "地点",
-      "posts": "帖子"
+      "places": "地點",
+      "posts": "貼文"
     },
     "errors": {
-      "load": "无法加载地点"
+      "load": "無法載入地點"
     },
-    "searchPlaceholder": "搜索名称、地区或坐标...",
+    "searchPlaceholder": "搜尋名稱、地區或座標…",
     "sort": {
-      "postsDesc": "帖子最多",
-      "nameAsc": "名称 A-Z",
-      "nameDesc": "名称 Z-A",
-      "countryAsc": "国家 A-Z"
+      "postsDesc": "貼文最多",
+      "nameAsc": "名稱 A-Z",
+      "nameDesc": "名稱 Z-A",
+      "countryAsc": "國家 A-Z"
     },
-    "resultsOne": "{count} 个结果",
-    "resultsOther": "{count} 个结果",
-    "loading": "正在加载地点...",
-    "emptyTitle": "还没有已索引的地点",
-    "emptyDescription": "先在设置中准备离线地点数据并重建分配，然后即可按位置对帖子分组。",
-    "noMatch": "没有匹配的地点。请尝试其他搜索词或排序。",
-    "metadataFallback": "离线城市级地点",
-    "postCountOne": "{count} 篇帖子",
-    "postCountOther": "{count} 篇帖子",
+    "resultsOne": "{count} 個結果",
+    "resultsOther": "{count} 個結果",
+    "loading": "正在載入地點…",
+    "emptyTitle": "還沒有已索引的地點",
+    "emptyDescription": "先在設定中準備離線地點資料並重建指派，然後即可依位置將貼文分組。",
+    "noMatch": "沒有符合的地點。請嘗試其他搜尋詞或排序。",
+    "metadataFallback": "離線城市級地點",
+    "postCountOne": "{count} 則貼文",
+    "postCountOther": "{count} 則貼文",
     "kinds": {
-      "manual": "手动地点",
+      "manual": "手動地點",
       "nearestCity": "最近城市",
-      "cityMatch": "城市匹配"
+      "cityMatch": "城市符合"
     },
     "readiness": {
-      "ready": "就绪",
+      "ready": "就緒",
       "empty": "空"
     }
   },
   "placePage": {
     "errors": {
-      "load": "无法加载地点"
+      "load": "無法載入地點"
     },
-    "badge": "离线地点",
-    "coordinatesLabel": "坐标",
-    "sourceLabel": "来源",
-    "approximateBadge": "近似城市匹配",
-    "emptyTitle": "此地点没有帖子",
-    "emptyDescription": "准备好离线地点数据后，可以在设置中重建地点分配。",
-    "metadataFallback": "离线城市级地点",
-    "heroApproximate": "根据已存储的照片 GPS 坐标分组，并匹配到最近城市，以便离线浏览。",
-    "heroExact": "根据已存储的照片 GPS 坐标解析，并保持离线可用。",
-    "postCountOne": "帖子",
-    "postCountOther": "帖子",
+    "badge": "離線地點",
+    "coordinatesLabel": "座標",
+    "sourceLabel": "來源",
+    "approximateBadge": "近似城市符合",
+    "emptyTitle": "此地點沒有貼文",
+    "emptyDescription": "準備好離線地點資料後，可以在設定中重建地點指派。",
+    "metadataFallback": "離線城市級地點",
+    "heroApproximate": "根據已儲存的相片 GPS 座標分組，並比對至最近城市，以便離線瀏覽。",
+    "heroExact": "根據已儲存的相片 GPS 座標解析，並保持離線可用。",
+    "postCountOne": "貼文",
+    "postCountOther": "貼文",
     "kind": {
-      "offline": "离线",
-      "manual": "手动",
+      "offline": "離線",
+      "manual": "手動",
       "nearestCity": "最近城市",
       "city": "城市",
-      "place": "地点",
-      "match": "匹配"
+      "place": "地點",
+      "match": "符合"
     }
   },
   "libraryPage": {
-    "eyebrow": "图库",
-    "title": "全部文件夹",
-    "description": "浏览并搜索所有已索引的应用文件夹。",
+    "eyebrow": "圖庫",
+    "title": "所有資料夾",
+    "description": "瀏覽並搜尋所有已索引的應用程式資料夾。",
     "stats": {
-      "folders": "文件夹",
-      "posts": "帖子"
+      "folders": "資料夾",
+      "posts": "貼文"
     },
     "errors": {
-      "load": "无法加载文件夹"
+      "load": "無法載入資料夾"
     },
-    "searchPlaceholder": "搜索名称或路径片段...",
+    "searchPlaceholder": "搜尋名稱或路徑片段…",
     "sort": {
       "recentDesc": "最近更新",
-      "imagesDesc": "帖子最多",
-      "nameAsc": "名称 A-Z",
-      "nameDesc": "名称 Z-A",
-      "pathAsc": "路径 A-Z"
+      "imagesDesc": "貼文最多",
+      "nameAsc": "名稱 A-Z",
+      "nameDesc": "名稱 Z-A",
+      "pathAsc": "路徑 A-Z"
     },
-    "resultsOne": "{count} 个结果",
-    "resultsOther": "{count} 个结果",
-    "loading": "正在加载文件夹...",
-    "emptyTitle": "还没有已索引的文件夹",
-    "emptyDescription": "在图库根目录下添加包含媒体的源文件夹，然后运行一次扫描。",
-    "noMatch": "没有匹配的文件夹。请尝试其他搜索或筛选。",
-    "topLevelSourceFolder": "顶级源文件夹",
-    "postsCountOne": "{count} 篇帖子",
-    "postsCountOther": "{count} 篇帖子",
-    "reelsCountOne": "{count} 条短片",
-    "reelsCountOther": "{count} 条短片",
+    "resultsOne": "{count} 個結果",
+    "resultsOther": "{count} 個結果",
+    "loading": "正在載入資料夾…",
+    "emptyTitle": "還沒有已索引的資料夾",
+    "emptyDescription": "在圖庫根目錄下新增包含媒體的來源資料夾，然後執行一次掃描。",
+    "noMatch": "沒有符合的資料夾。請嘗試其他搜尋或篩選條件。",
+    "topLevelSourceFolder": "頂層來源資料夾",
+    "postsCountOne": "{count} 則貼文",
+    "postsCountOther": "{count} 則貼文",
+    "reelsCountOne": "{count} 部短影音",
+    "reelsCountOther": "{count} 部短影音",
     "readiness": {
-      "ready": "就绪",
+      "ready": "就緒",
       "empty": "空"
     },
-    "moreOptions": "更多选项",
-    "openFolder": "打开文件夹",
-    "deleteFolder": "删除文件夹",
-    "noRecentMedia": "没有最近媒体",
+    "moreOptions": "更多選項",
+    "openFolder": "開啟資料夾",
+    "deleteFolder": "刪除資料夾",
+    "noRecentMedia": "沒有最近媒體",
     "delete": {
-      "title": "删除此应用文件夹？",
-      "sourceTooTitle": "同时删除源文件夹",
-      "sourceTooNoChildren": "除了删除该文件夹的直接帖子外，也一并删除源文件夹本身。",
-      "sourceTooWithChildrenOne": "同时删除 {count} 个子应用文件夹及其子树中的所有文件。",
-      "sourceTooWithChildrenOther": "同时删除 {count} 个子应用文件夹及其子树中的所有文件。",
-      "warning": "这样做会永久删除所选源文件夹及其内部的所有子文件夹和文件，包括不受支持的文件。此操作无法撤销。",
-      "directPostsOne": "{count} 个直接帖子",
-      "directPostsOther": "{count} 个直接帖子",
-      "childFoldersOne": "{count} 个子应用文件夹",
-      "childFoldersOther": "{count} 个子应用文件夹",
-      "messageDeleteSource": "这会永久删除 {directPosts}，并从硬盘中移除此源文件夹。",
-      "messageKeepChildren": "这会永久删除 {directPosts}。{childFolders} 会被保留。",
-      "messageEmptyFolder": "这会永久删除 {directPosts}。仅当源文件夹变为空时，它本身才会被移除。",
-      "confirmSubtree": "删除文件夹子树",
-      "confirmFolder": "删除应用文件夹",
-      "loadingSubtree": "正在删除子树...",
-      "loadingFolder": "正在删除...",
-      "error": "无法删除此应用文件夹。"
+      "title": "刪除此應用程式資料夾？",
+      "sourceTooTitle": "同時刪除來源資料夾",
+      "sourceTooNoChildren": "除了刪除該資料夾的直接貼文外，也一併刪除來源資料夾本身。",
+      "sourceTooWithChildrenOne": "同時刪除 {count} 個子應用程式資料夾及其子樹中的所有檔案。",
+      "sourceTooWithChildrenOther": "同時刪除 {count} 個子應用程式資料夾及其子樹中的所有檔案。",
+      "warning": "這樣做會永久刪除所選來源資料夾及其內部的所有子資料夾與檔案，包括不支援的檔案。此操作無法復原。",
+      "directPostsOne": "{count} 則直接貼文",
+      "directPostsOther": "{count} 則直接貼文",
+      "childFoldersOne": "{count} 個子應用程式資料夾",
+      "childFoldersOther": "{count} 個子應用程式資料夾",
+      "messageDeleteSource": "這會永久刪除 {directPosts}，並從硬碟中移除此來源資料夾。",
+      "messageKeepChildren": "這會永久刪除 {directPosts}。{childFolders} 會被保留。",
+      "messageEmptyFolder": "這會永久刪除 {directPosts}。僅當來源資料夾變為空時，它本身才會被移除。",
+      "confirmSubtree": "刪除資料夾子樹",
+      "confirmFolder": "刪除應用程式資料夾",
+      "loadingSubtree": "正在刪除子樹…",
+      "loadingFolder": "正在刪除…",
+      "error": "無法刪除此應用程式資料夾。"
     }
   },
   "trashPage": {
-    "eyebrow": "回收站",
-    "title": "已删除的帖子",
-    "description": "移到这里的帖子会保留在磁盘上，直到你将其永久删除。",
-    "selectedOne": "已选 {count} 条帖子",
-    "selectedOther": "已选 {count} 条帖子",
-    "restoreButton": "恢复",
-    "deleteButton": "永久删除",
-    "libraryUnavailableTitle": "图库存储不可用",
-    "libraryUnavailableDescription": "当前配置的图库存储不可用。",
-    "loadErrorTitle": "无法加载回收站",
-    "loading": "正在加载回收站...",
-    "emptyTitle": "回收站为空",
-    "emptyDescription": "已删除的帖子会显示在这里，方便你恢复或永久移除。",
-    "selectItem": "选择 {label}",
-    "deselectItem": "取消选择 {label}",
-    "trashedAt": "{date} 已移入回收站",
-    "recently": "刚刚",
-    "openFolder": "打开文件夹",
+    "eyebrow": "垃圾桶",
+    "title": "已刪除的貼文",
+    "description": "移到這裡的貼文會保留在磁碟上，直到您將其永久刪除。",
+    "selectedOne": "已選取 {count} 則貼文",
+    "selectedOther": "已選取 {count} 則貼文",
+    "restoreButton": "還原",
+    "deleteButton": "永久刪除",
+    "libraryUnavailableTitle": "圖庫儲存空間無法使用",
+    "libraryUnavailableDescription": "目前設定的圖庫儲存空間無法使用。",
+    "loadErrorTitle": "無法載入垃圾桶",
+    "loading": "正在載入垃圾桶…",
+    "emptyTitle": "垃圾桶是空的",
+    "emptyDescription": "已刪除的貼文會顯示在這裡，方便您還原或永久移除。",
+    "selectItem": "選取 {label}",
+    "deselectItem": "取消選取 {label}",
+    "trashedAt": "{date} 已移至垃圾桶",
+    "recently": "剛剛",
+    "openFolder": "開啟資料夾",
     "restoreDialog": {
-      "title": "恢复所选帖子？",
-      "messageOne": "要将所选的 {count} 条帖子恢复到应用中吗？",
-      "messageOther": "要将所选的 {count} 条帖子恢复到应用中吗？",
-      "confirm": "恢复",
-      "loading": "正在恢复..."
+      "title": "還原所選貼文？",
+      "messageOne": "要將所選的 {count} 則貼文還原至應用程式中嗎？",
+      "messageOther": "要將所選的 {count} 則貼文還原至應用程式中嗎？",
+      "confirm": "還原",
+      "loading": "正在還原…"
     },
     "deleteDialog": {
-      "title": "永久删除所选帖子？",
-      "messageOne": "这将永久删除所选的 {count} 条帖子，并从磁盘移除原始文件。",
-      "messageOther": "这将永久删除所选的 {count} 条帖子，并从磁盘移除原始文件。",
-      "confirm": "永久删除",
-      "loading": "正在删除...",
-      "warning": "原始文件、缩略图和预览图都会被永久删除。此操作无法撤销。"
+      "title": "永久刪除所選貼文？",
+      "messageOne": "這將永久刪除所選的 {count} 則貼文，並從磁碟移除原始檔案。",
+      "messageOther": "這將永久刪除所選的 {count} 則貼文，並從磁碟移除原始檔案。",
+      "confirm": "永久刪除",
+      "loading": "正在刪除…",
+      "warning": "原始檔案、縮圖與預覽圖都會被永久刪除。此操作無法復原。"
     },
     "errors": {
-      "refresh": "无法刷新更新后的图库状态。",
-      "processOne": "有 {count} 条帖子无法处理。",
-      "processOther": "有 {count} 条帖子无法处理。"
+      "refresh": "無法重新整理更新後的圖庫狀態。",
+      "processOne": "有 {count} 則貼文無法處理。",
+      "processOther": "有 {count} 則貼文無法處理。"
     }
   },
   "explore": {
-    "back": "返回探索帖子",
-    "searchPlaceholder": "搜索",
-    "clearSearch": "清除搜索",
+    "back": "返回探索貼文",
+    "searchPlaceholder": "搜尋",
+    "clearSearch": "清除搜尋",
     "recentTitle": "最近",
-    "clearAll": "清除全部",
-    "tabsAria": "搜索结果标签页",
+    "clearAll": "全部清除",
+    "tabsAria": "搜尋結果分頁",
     "tabs": {
-      "media": "照片和视频",
-      "folders": "应用文件夹"
+      "media": "相片與影片",
+      "folders": "應用程式資料夾"
     },
     "errors": {
-      "search": "无法搜索帖子",
-      "load": "无法加载探索页"
+      "search": "無法搜尋貼文",
+      "load": "無法載入探索頁"
     },
-    "emptySearchTitle": "没有匹配的照片或视频",
-    "emptySearchDescription": "请尝试其他文件名或文件夹关键词。",
-    "loadingFolders": "正在加载文件夹...",
-    "noFoldersFound": "未找到应用文件夹。",
-    "emptyTitle": "暂时没有可探索内容",
-    "emptyDescription": "先为几个文件夹建立索引，这个页面就会开始在这里展示帖子。",
-    "folderPostsOne": "{count} 篇帖子",
-    "folderPostsOther": "{count} 篇帖子",
-    "gridAria": "探索帖子"
+    "emptySearchTitle": "沒有符合的相片或影片",
+    "emptySearchDescription": "請嘗試其他檔名或資料夾關鍵字。",
+    "loadingFolders": "正在載入資料夾…",
+    "noFoldersFound": "找不到應用程式資料夾。",
+    "emptyTitle": "暫時沒有可探索的內容",
+    "emptyDescription": "先為幾個資料夾建立索引，這個頁面就會開始在這裡展示貼文。",
+    "folderPostsOne": "{count} 則貼文",
+    "folderPostsOther": "{count} 則貼文",
+    "gridAria": "探索貼文"
   },
   "media": {
-    "seekVideo": "调整视频进度",
-    "enableSound": "开启声音",
-    "muteSound": "静音",
-    "resumePlayback": "继续播放",
-    "pausePlayback": "暂停播放",
-    "closeViewer": "关闭查看器"
+    "seekVideo": "調整影片進度",
+    "enableSound": "開啟聲音",
+    "muteSound": "靜音",
+    "resumePlayback": "繼續播放",
+    "pausePlayback": "暫停播放",
+    "closeViewer": "關閉檢視器"
   },
   "scanActivity": {
     "state": {
-      "queued": "扫描已排队",
-      "pausing": "正在暂停扫描…",
-      "paused": "扫描已暂停",
-      "cancelling": "正在取消扫描…"
+      "queued": "掃描已排入佇列",
+      "pausing": "正在暫停掃描…",
+      "paused": "掃描已暫停",
+      "cancelling": "正在取消掃描…"
     },
     "controls": {
-      "pause": "暂停",
-      "resume": "继续",
-      "cancel": "取消扫描",
-      "keepsWork": "已完成的工作会保留。",
-      "error": "扫描状态已更改，或无法发送请求。请检查当前状态并重试。",
-      "unavailable": "此阶段无法暂停或取消。"
+      "pause": "暫停",
+      "resume": "繼續",
+      "cancel": "取消掃描",
+      "keepsWork": "已完成的工作會保留。",
+      "error": "掃描狀態已變更，或無法傳送要求。請檢查目前狀態並重試。",
+      "unavailable": "此階段無法暫停或取消。"
     },
-    "title": "图库活动",
-    "showDetails": "显示图库活动",
-    "runningDetails": "图库正在扫描。查看详情",
-    "syncDetails": "来源正在同步。查看详情",
-    "attentionDetails": "图库扫描需要处理。查看详情",
-    "unavailableDetails": "无法获取扫描状态。查看详情",
-    "unavailable": "状态不可用",
-    "synchronizing": "正在同步来源",
-    "openSettings": "打开设置",
-    "openSources": "打开来源",
-    "openLibrary": "打开图库",
-    "openIssue": "在状态页查看扫描结果",
-    "openStatus": "在状态页查看上次扫描",
-    "acknowledge": "确认已查看",
-    "acknowledgeError": "无法保存确认状态，请重试。",
-    "acknowledgeResults": "确认已查看 {count} 个结果",
-    "earlierIssue": "较早的扫描需要处理",
-    "similarResults": "{count} 次扫描报告了此问题。",
-    "details": "详情",
-    "completed": "扫描完成。",
-    "completedWithErrors": "扫描完成，但有错误。",
-    "failed": "未能完成扫描。",
-    "cancelled": "扫描已取消，已完成的工作已保留。"
+    "title": "圖庫活動",
+    "showDetails": "顯示圖庫活動",
+    "runningDetails": "圖庫正在掃描。檢視詳情",
+    "syncDetails": "來源正在同步。檢視詳情",
+    "attentionDetails": "圖庫掃描需要處理。檢視詳情",
+    "unavailableDetails": "無法取得掃描狀態。檢視詳情",
+    "unavailable": "狀態無法使用",
+    "synchronizing": "正在同步來源",
+    "openSettings": "開啟設定",
+    "openSources": "開啟來源",
+    "openLibrary": "開啟圖庫",
+    "openIssue": "在狀態頁檢視掃描結果",
+    "openStatus": "在狀態頁檢視上次掃描",
+    "acknowledge": "確認已檢視",
+    "acknowledgeError": "無法儲存確認狀態，請重試。",
+    "acknowledgeResults": "確認已檢視 {count} 個結果",
+    "earlierIssue": "較早的掃描需要處理",
+    "similarResults": "{count} 次掃描回報了此問題。",
+    "details": "詳情",
+    "completed": "掃描完成。",
+    "completedWithErrors": "掃描完成，但有錯誤。",
+    "failed": "未能完成掃描。",
+    "cancelled": "掃描已取消，已完成的工作已保留。"
   },
   "scanProgress": {
     "titles": {
-      "rebuild": "正在重建图库",
-      "thumbnails": "正在重新生成缩略图",
-      "scan": "正在扫描图库"
+      "rebuild": "正在重建圖庫",
+      "thumbnails": "正在重新產生縮圖",
+      "scan": "正在掃描圖庫"
     },
     "phases": {
-      "idle": "空闲",
-      "migration": "迁移",
-      "derivatives": "衍生文件",
-      "discovery": "发现"
+      "idle": "閒置",
+      "migration": "移轉",
+      "derivatives": "衍生檔案",
+      "discovery": "偵測"
     },
     "summary": {
-      "migration": "正在开始索引前升级旧版缩略图和预览。",
-      "derivativesThumbnails": "正在生成动态流缩略图、个人主页缩略图和视频封面。",
-      "derivativesRebuild": "正在为重建后的图库生成缺失的缩略图和预览。",
-      "derivatives": "正在为排队中的更改生成缩略图和预览。",
-      "discoveryThumbnails": "正在重新生成缩略图前加载已索引的媒体。",
-      "discoveryRebuild": "正在发现当前图库根目录中的文件夹和媒体。",
-      "discovery": "正在发现文件夹和媒体..."
+      "migration": "正在開始索引前升級舊版縮圖與預覽。",
+      "derivativesThumbnails": "正在產生動態消息縮圖、個人檔案縮圖與影片封面。",
+      "derivativesRebuild": "正在為重建後的圖庫產生遺失的縮圖與預覽。",
+      "derivatives": "正在為排隊中的變更產生縮圖與預覽。",
+      "discoveryThumbnails": "正在重新產生縮圖前載入已索引的媒體。",
+      "discoveryRebuild": "正在偵測目前圖庫根目錄中的資料夾與媒體。",
+      "discovery": "正在偵測資料夾與媒體…"
     },
     "operations": {
-      "checking_derivatives": "正在检查衍生文件",
-      "backfilling_asset_key": "正在补全资源键",
-      "moving_thumbnail": "正在移动缩略图",
-      "moving_preview": "正在移动预览",
-      "repairing_thumbnail": "正在修复缩略图",
-      "repairing_preview": "正在修复预览",
-      "regenerating_derivatives": "正在重新生成衍生文件",
-      "discovering_media": "正在发现文件夹和媒体",
-      "generating_thumbnail": "正在生成缩略图",
-      "generating_preview": "正在生成预览",
-      "generating_thumbnail_and_preview": "正在生成缩略图和预览"
+      "checking_derivatives": "正在檢查衍生檔案",
+      "backfilling_asset_key": "正在補全資源鍵",
+      "moving_thumbnail": "正在移動縮圖",
+      "moving_preview": "正在移動預覽",
+      "repairing_thumbnail": "正在修復縮圖",
+      "repairing_preview": "正在修復預覽",
+      "regenerating_derivatives": "正在重新產生衍生檔案",
+      "discovering_media": "正在偵測資料夾與媒體",
+      "generating_thumbnail": "正在產生縮圖",
+      "generating_preview": "正在產生預覽",
+      "generating_thumbnail_and_preview": "正在產生縮圖與預覽"
     },
     "metrics": {
-      "assetsChecked": "已检查 {value} 个资源",
-      "moved": "已移动 {count} 个",
-      "repaired": "已修复 {count} 个",
-      "missing": "缺失 {count} 个",
-      "jobsComplete": "已完成 {value} 个任务",
-      "thumbnails": "{count} 个缩略图",
-      "previews": "{count} 个预览",
-      "foldersProcessed": "已处理 {value} 个文件夹",
-      "postsIndexed": "已索引 {value} 个帖子"
+      "assetsChecked": "已檢查 {value} 個資源",
+      "moved": "已移動 {count} 個",
+      "repaired": "已修復 {count} 個",
+      "missing": "遺失 {count} 個",
+      "jobsComplete": "已完成 {value} 個任務",
+      "thumbnails": "{count} 個縮圖",
+      "previews": "{count} 個預覽",
+      "foldersProcessed": "已處理 {value} 個資料夾",
+      "postsIndexed": "已索引 {value} 則貼文"
     },
     "stats": {
-      "folders": "文件夹",
-      "posts": "帖子",
-      "thumbnails": "缩略图",
-      "previews": "预览",
-      "assetsChecked": "已检查资源",
-      "filesMoved": "已移动文件",
-      "filesRepaired": "已修复文件",
-      "missingFiles": "缺失文件",
-      "jobsComplete": "已完成任务",
-      "queuedJobs": "排队任务",
-      "foldersFound": "已找到文件夹",
-      "foldersProcessed": "已处理文件夹",
-      "postsFound": "已找到帖子",
-      "postsIndexed": "已索引帖子"
+      "folders": "資料夾",
+      "posts": "貼文",
+      "thumbnails": "縮圖",
+      "previews": "預覽",
+      "assetsChecked": "已檢查資源",
+      "filesMoved": "已移動檔案",
+      "filesRepaired": "已修復檔案",
+      "missingFiles": "遺失檔案",
+      "jobsComplete": "已完成任務",
+      "queuedJobs": "排隊中任務",
+      "foldersFound": "已找到資料夾",
+      "foldersProcessed": "已處理資料夾",
+      "postsFound": "已找到貼文",
+      "postsIndexed": "已索引貼文"
     }
   },
   "errors": {
-    "loadAppStats": "无法加载应用统计信息",
-    "scanStatusConnectionLost": "刷新扫描状态时连接中断。",
-    "sessionEnded": "你的会话已结束，请重新登录。",
-    "loadAccessStatus": "无法加载访问保护状态。",
-    "updateSavedPost": "无法更新已保存的帖子",
-    "collectionNameExists": "合集名称已存在。",
-    "collectionNotFound": "未找到合集。",
-    "defaultCollectionManaged": "默认合集的收录由书签按钮管理。",
-    "loadCollection": "无法加载合集",
-    "loadFeed": "无法加载动态流",
-    "loadFolderStories": "无法加载文件夹故事",
-    "loadStoryCapsule": "无法加载此故事集",
-    "loadFolder": "无法加载文件夹",
-    "loadFolderSharing": "无法加载文件夹共享设置",
-    "loadHomeRail": "无法加载首页横栏",
-    "loadFeedCapsule": "无法加载此内容集",
-    "unlockFolderShare": "无法解锁此文件夹共享。",
-    "loadSharedPost": "无法加载此共享帖子。",
-    "loadPost": "无法加载帖子"
+    "loadAppStats": "無法載入應用程式統計資訊",
+    "scanStatusConnectionLost": "重新整理掃描狀態時連線中斷。",
+    "sessionEnded": "您的工作階段已結束，請重新登入。",
+    "loadAccessStatus": "無法載入存取保護狀態。",
+    "updateSavedPost": "無法更新已儲存的貼文",
+    "collectionNameExists": "收藏集名稱已存在。",
+    "collectionNotFound": "找不到收藏集。",
+    "defaultCollectionManaged": "預設收藏集的收錄由書籤按鈕管理。",
+    "loadCollection": "無法載入收藏集",
+    "loadFeed": "無法載入動態消息",
+    "loadFolderStories": "無法載入資料夾限時動態",
+    "loadStoryCapsule": "無法載入此故事集",
+    "loadFolder": "無法載入資料夾",
+    "loadFolderSharing": "無法載入資料夾共享設定",
+    "loadHomeRail": "無法載入首頁橫欄",
+    "loadFeedCapsule": "無法載入此內容集",
+    "unlockFolderShare": "無法解鎖此資料夾共享。",
+    "loadSharedPost": "無法載入此共享貼文。",
+    "loadPost": "無法載入貼文"
   }
 }
