@@ -7,7 +7,7 @@ import zh from './zh.json';
 
 export const SUPPORTED_LOCALES = ['en', 'es', 'zh', 'de'] as const;
 export type SupportedLocale = (typeof SUPPORTED_LOCALES)[number];
-export const DEFAULT_LOCALE: SupportedLocale = 'en';
+export const DEFAULT_LOCALE: SupportedLocale = 'zh';
 
 const messages: Record<SupportedLocale, typeof en> = {
   en,
@@ -51,7 +51,7 @@ export function resolvePreferredLocale(...candidates: Array<string | null | unde
 
 export function syncDocumentLanguage(locale: SupportedLocale) {
   if (typeof document !== 'undefined') {
-    document.documentElement.lang = locale;
+    document.documentElement.lang = locale === 'zh' ? 'zh-Hant' : locale;
   }
 }
 
@@ -59,7 +59,7 @@ export function createFoldergramI18n(locale: SupportedLocale = DEFAULT_LOCALE) {
   return createI18n({
     legacy: false,
     locale,
-    fallbackLocale: DEFAULT_LOCALE,
+    fallbackLocale: 'en',
     messages
   });
 }
