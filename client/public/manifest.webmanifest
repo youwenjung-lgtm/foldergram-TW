@@ -1,7 +1,8 @@
 {
   "name": "Foldergram",
   "short_name": "Foldergram",
-  "description": "A local-only photo and video gallery for folders.",
+  "description": "專為資料夾打造的本機相片與影片圖庫。",
+  "lang": "zh-Hant",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
